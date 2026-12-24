@@ -1,8 +1,8 @@
 """Snow shelter: a straight tunnel with an A-shaped inside, piled over a wooden form. All sizes in inches.
 Run: python3 shelter.py   -> strength, warmth, air and weather checks, saved to results.json"""
-import os, sys, json, numpy as np
-R = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [R+'/old_dome/sim', R+'/old_dome/design']
-from structure import Dome, STRENGTH, mohr, crrel_viscosity, G, LB, IN      # same solver and paper strengths as the dome
+import os, json, numpy as np
+R = os.path.dirname(os.path.abspath(__file__))
+from solver import Solid, STRENGTH, mohr, crrel_viscosity, G, LB, IN   
 LEG, LENGTH, DROP = 44., 80., 3.0          # A-frame leg, tunnel length, how far the form is lowered
 FOOT = 1.83                                # square-cut feet hold the bottom edge of the panels this far off the ground
 CROWN, BASE, TOPW = 10., 20., 7.           # snow over the ridge, snow at the foot, half width of the flat top
@@ -16,7 +16,7 @@ def outline(melt=0.):
     """Half section of the snow after the form drops: inner and outer line, foot to top."""
     top = H+FOOT+DROP+CROWN-melt
     return [[W, 0], [W, FOOT+DROP], [0, H+FOOT+DROP]], [[W+BASE-melt, 0], [TOPW-.3*melt, top], [0, top]]
-class Vault(Dome):
+class Vault(Solid):
     """Snow standing alone, form lowered, both ends free. x across, y along, z up."""
     def __init__(s, melt=0., nr=6, na=28, nz=24):
         i, o = outline(melt); s.H = o[-1][1]; i, o = resample(i, na), resample(o, na)

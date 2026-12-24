@@ -20,7 +20,7 @@ Also considered:
 
 ## Simulated (`shelter.py`, `results.json`)
 Snow standing alone, both ends free. Strength is the weakest igloo snow in the papers: Handy, cohesion 4.9 kPa, 33 degrees.
-Sources with pages are in [old_dome/docs/assumptions.md](old_dome/docs/assumptions.md).
+Sources with pages are in [SOURCES.md](SOURCES.md).
 
 | Share of that strength used | Full | 3 in melted | 5 in melted |
 |---|---|---|---|
@@ -45,15 +45,9 @@ Sources with pages are in [old_dome/docs/assumptions.md](old_dome/docs/assumptio
 
 ## Run
 ```bash
-pip install numpy scipy pandas shapely pillow
+pip install numpy scipy pandas
 ```
 ```bash
 python3 shelter.py && python3 weather.py
 ```
-```bash
-blender -b -P render.py -- stills
-```
-```bash
-blender -b -P render.py -- anim && python3 captions.py
-```
-The video needs ffmpeg. PDFs are kept out of git because the repo is public.
+PDFs are kept out of git because the repo is public.

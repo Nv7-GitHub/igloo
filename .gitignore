@@ -1,12 +1,5 @@
 __pycache__/
+.DS_Store
 
 # Papers are copyrighted and this repo is public
 papers/*.pdf
-out/scene.npz
-out/frames/
-old_dome/out/scene.npz
-__pycache__/
-old_dome/out/frames/
-.DS_Store
-out/
-!old_dome/out/

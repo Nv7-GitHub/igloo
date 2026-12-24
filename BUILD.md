@@ -3,11 +3,9 @@
 **Designed and simulated only. Nothing has been built yet.**
 
 You build a wooden tent, shovel snow over it, let the snow harden, then lower the wood 3 in so the snow holds itself up. The wood stays just below as a
-safety net. No blocks, no molds, no laser cutting. **Watch it first: [assembly.mp4](pics/assembly.mp4).** Shopping: [parts_list.csv](parts_list.csv).
+safety net. No blocks, no molds, no laser cutting. Shopping: [parts_list.csv](parts_list.csv).
 
 **Sleeps one.** Inside: 80 in long, 46 in wide at the floor, about 38 in high at the peak. A way out at both ends. Get one helper for the shoveling and the tests.
-
-![Finished](pics/8_finished.png)
 
 ## 1. Cut (the store can do every straight cut)
 | Take | Do this | You get |
@@ -15,14 +13,12 @@ safety net. No blocks, no molds, no laser cutting. **Watch it first: [assembly.m
 | 2 OSB sheets | Cut each to 80 x 44 in | 2 roof halves |
 | 2 OSB sheets | Leave whole. In the middle of the long bottom edge, saw out a triangle 40 in wide and 32 in tall | 2 end walls. **The triangles are the doors** |
 | 4 of the 2x4s | Cut two 44 in pieces from each | 8 legs |
-| 1 2x4 | Cut 5 in pieces | 16 spacers (the red blocks in the video) |
+| 1 2x4 | Cut 5 in pieces | 16 spacers |
 | 3 furring strips | 42 + 42, 42 + 42, 34 + 34 in | 4 ties, 2 door strips |
 
 **Finish the doors:** saw 7 in off the tip, which leaves an air vent. Screw a 34 in strip across the outside with four 1-1/4 in screws, 11 in up. It sticks out past the edges so the door cannot fall inward.
 
 ## 2. Make 4 frames
-![Frames](pics/1_frames.png)
-
 Lay two legs on the floor so their top corners touch and cross, with the outer corners of the feet **46 in apart**.
 
 | Joint | Screws |
@@ -44,8 +40,6 @@ Get MIT's permission in writing, including for sleeping there.
 **Test the release at home first.** Screw two scraps of OSB together, cover them with two layers of plastic, pack snow or freezer frost on top and freeze it overnight. The wood should slide off the plastic by hand.
 
 ## 4. Day 1: build and bury
-![Form](pics/2_form.png)
-
 1. Clear and stamp a level 9 x 9 ft patch. Set out the spacers, **two stacked under each foot**, and stand the frames on them, evenly spaced over 80 in.
 2. Screw on the roof halves.
 3. Drape **two layers of plastic** over the roof, each 10 ft across and 7 ft along, reaching the ground on both sides. Snow freezes to the outer sheet. The two sheets slide on each other, so the wood does not freeze in.
@@ -57,12 +51,8 @@ Get MIT's permission in writing, including for sleeping there.
 
 Check the snow: pack a bucket the same way. The snow in it must weigh **15 lb or more**. If it is less, pack harder.
 
-![Snow on](pics/3_snow_on.png)
-
 ## 5. Day 3: lower the wood, then stand on it
-| Before: wood holds the snow up | After: snow holds itself up |
-|---|---|
-| ![Before](pics/4_before_lowering.png) | ![After](pics/5_after_lowering.png) |
+Before this, the wood holds the snow up. After it, the snow holds itself up.
 
 After two cold nights:
 1. Remove the screws that hold the end walls to the frames.
@@ -74,15 +64,11 @@ After two cold nights:
 
 **Pass:** no crack and less than 1/4 in of drop. **Fail, or a crack at any step:** nobody goes in. Knock it down from outside.
 
-![Standing on it](pics/6_stand_test.png)
-
 ## 6. Sleep
 Fill the floor with snow level with the ties, then add an insulated pad and a bag rated to 0 F. **Leave the wood in.**
 
 **Doors:** lean one on each end from outside, standing on two single spacers, so there is a 1.5 in gap below and the open triangle above. Do not fasten them. You must be able to push them over from inside.
 **Wind:** heap loose snow 5 ft long and 2 ft high in front of the windier end, starting 30 in out from the door. Never seal the gaps: with no fresh air, CO2 becomes deadly.
-
-![Inside, cut open](pics/7_inside.png)
 
 **Do not sleep in it if:**
 - It has not passed the standing test, or anything has cracked since.
