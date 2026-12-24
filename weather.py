@@ -9,7 +9,7 @@ ELNINO = [1980,1983,1987,1988,1992,1995,1998,2003,2005,2007,2010,2015,2016,2019,
 STRONG = [1983,1992,1998,2016,2024]                              # 1.5 or more
 r = dict(starts={})
 c = lambda ok, ys: (sum(bool(ok[y]) for y in ys), len(ys))
-for sleepers, cold in ((1, 25), (2, 20)):                          # two people warm it more, so it must be colder outside to keep the snow face frozen
+for sleepers, cold in ((1, 23),):                                  # one sleeper warms it about 11 F; colder than this keeps the snow face frozen
   ok = {}
   for y in range(1980, 2027):
       n = []

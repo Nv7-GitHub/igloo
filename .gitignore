@@ -7,3 +7,6 @@ out/frames/
 old_dome/out/scene.npz
 __pycache__/
 old_dome/out/frames/
+.DS_Store
+out/
+!old_dome/out/

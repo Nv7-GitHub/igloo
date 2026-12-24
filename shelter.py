@@ -3,10 +3,10 @@ Run: python3 shelter.py   -> strength, warmth, air and weather checks, saved to 
 import os, sys, json, numpy as np
 R = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [R+'/old_dome/sim', R+'/old_dome/design']
 from structure import Dome, STRENGTH, mohr, crrel_viscosity, G, LB, IN      # same solver and paper strengths as the dome
-LEG, LENGTH, DROP = 56., 96., 3.0          # A-frame leg, tunnel length, how far the form is lowered
-FOOT = 2.0                                 # square-cut feet hold the bottom edge of the panels this far off the ground
-CROWN, BASE, TOPW = 12., 24., 7.           # snow over the ridge, snow at the foot, half width of the flat top
-W = 32.; H = np.sqrt(LEG**2-W**2)          # half width and height of the A: feet 64 in apart, room for two
+LEG, LENGTH, DROP = 44., 80., 3.0          # A-frame leg, tunnel length, how far the form is lowered
+FOOT = 1.83                                # square-cut feet hold the bottom edge of the panels this far off the ground
+CROWN, BASE, TOPW = 10., 20., 7.           # snow over the ridge, snow at the foot, half width of the flat top
+W = 23.; H = np.sqrt(LEG**2-W**2)          # half width and height of the A: feet 46 in apart, room for one
 RHO = 400.                                 # shovelled and stamped snow, kg/m3 (guess: weigh a bucket)
 
 def resample(P, n):
@@ -48,11 +48,11 @@ def survives(d, loads, mat, factors=(1, 1.5, 2, 3, 4, 5)):
 if __name__ == '__main__':
     out = {}; P = 300*LB*G
     print('SNOW ALONE, form lowered. use = share of the weakest paper strength (Handy) at the worst point')
-    for name, k in {'full': {}, '4 in melted': dict(melt=4.), '6 in melted': dict(melt=6.), 'fine mesh': dict(nr=9, na=42)}.items():
+    for name, k in {'full': {}, '3 in melted': dict(melt=3.), '5 in melted': dict(melt=5.), 'fine mesh': dict(nr=9, na=42)}.items():
         d = Vault(**k); out[name] = r = dict(lb=d.vol*RHO/LB, m3=d.vol); print(f' {name}: {r["lb"]:.0f} lb, {d.H:.0f} in tall')
-        for n, L in {'own weight': [], '300 lb mid': [(48, P)], '300 lb 24 in from end': [(24, P)], '300 lb 12 in from end': [(12, P)], '300 lb at end': [(3, P)]}.items():
+        for n, L in {'own weight': [], '300 lb mid': [(40, P)], '300 lb 24 in from end': [(24, P)], '300 lb 12 in from end': [(12, P)], '300 lb at end': [(3, P)]}.items():
             u, pr = d.solve(L); m = mohr(pr, **STRENGTH['low']); r[n] = dict(tension=pr[:,2].max()/1e3, compression=-pr[:,0].min()/1e3, use=m.max())
-            if name in ('full', '4 in melted') and n in ('own weight', '300 lb mid'): r[n]['survives'] = survives(d, L, 'low')
+            if name in ('full', '3 in melted') and n in ('own weight', '300 lb mid'): r[n]['survives'] = survives(d, L, 'low')
             print(f'   {n:22s}', ' '.join(f'{a} {b:.2f}' for a, b in r[n].items()), flush=True)
     d = Vault(); out['sag'] = {}
     for rho in (350, 400, 450):
@@ -60,18 +60,18 @@ if __name__ == '__main__':
         for T in (-9, -3, -.5): out['sag'][f'{rho}|{T}'] = s = U/crrel_viscosity(rho, T)*86400e3; print(f' sag {rho} kg/m3 {T} C: {s:.1f} mm/day')
     # the wooden form carrying all the snow (before lowering, or if the snow ever fails)
     q = max((np.interp(x, [TOPW, W+BASE], [d.H, 0])-(H+FOOT+DROP)*(1-x/W))*IN*RHO*G for x in np.linspace(TOPW, W-2, 40))*(.25+.5*.75)/47.88   # psf square to the panel; sideways push taken as half the weight
-    leg = q*32/12*(LEG/12)**2/8*12/3.06; pan = q*(30.5/12)**2/8*12; out['form'] = dict(psf=q, leg_psi=leg, panel_inlb_ft=pan)
+    leg = q*26.7/12*(LEG/12)**2/8*12/3.06; pan = q*(25.7/12)**2/8*12; out['form'] = dict(psf=q, leg_psi=leg, panel_inlb_ft=pan)
     print(f' form: {q:.0f} psf, 2x4 legs {leg:.0f} psi (allowed about 1500: No.2 SPF 875 x 1.5 size x 1.15 snow), OSB {pan:.0f} in-lb/ft (7/16 in is allowed about 385, 443 for snow)')
     # warmth
     ks = 2.5e-6*RHO**2-1.23e-4*RHO+.024; i, o = outline(); ft2 = .0929
-    t = 15*IN                                                     # average snow thickness square to the wall
+    t = 13*IN                                                     # average snow thickness square to the wall
     wall = 2*LEG*LENGTH*IN**2/(1/8+.011/.13+.15+t/ks+1/20); ends = 2*W*H*IN**2/(1/8+.011/.13+1/20); floor = 2*W*LENGTH*IN**2/(1/8+1+.3)*.5; vent = 12*.335
-    tot = wall+ends+floor+vent; out['warmer_F'] = {n: 75*n/tot*1.8 for n in (1, 2)}
-    print(f' heat loss W/K: snow walls {wall:.1f}, wooden ends {ends:.1f}, floor {floor:.1f}, air {vent:.1f} -> warmer inside by {out["warmer_F"][1]:.0f} F alone, {out["warmer_F"][2]:.0f} F with two')
-    # air: each end has a triangle 6 in tall above the door and a 1.5 x 48 in gap below it. 13 L/h of CO2 per sleeper
-    vol = W*H*LENGTH*IN**3; top = 6*6*W/H*IN**2; bot = 72*IN**2; out['co2'] = {}
-    for n in (1, 2):
+    tot = wall+ends+floor+vent; out['warmer_F'] = {n: 75*n/tot*1.8 for n in (1,)}
+    print(f' heat loss W/K: snow walls {wall:.1f}, wooden ends {ends:.1f}, floor {floor:.1f}, air {vent:.1f} -> warmer inside by {out["warmer_F"][1]:.0f} F')
+    # air: each end has a triangle 5.5 in tall above the door and a 1.5 x 38 in gap below it. 13 L/h of CO2 per sleeper
+    vol = W*H*LENGTH*IN**3; top = 5.5*5.5*W/H*IN**2; bot = 57*IN**2; out['co2'] = {}
+    for n in (1,):
         for name, (a, b, dT) in {'all open': (2*top, 2*bot, 3), 'one end buried': (top, bot, 3), 'one end buried, almost no warmth': (top, bot, 1), 'one end buried, other 80% blocked': (.2*top, .2*bot, 3)}.items():
-            q = .6/np.sqrt(1/a**2+1/b**2)*np.sqrt(2*9.81*.75*dT/268)*3600; c = 420+13e3*n/q*(1-np.exp(-q/vol*8)); out['co2'][f'{n}|{name}'] = c; print(f' CO2 after 8 h, {n} sleeping, {name}: {c:.0f} ppm')
+            q = .6/np.sqrt(1/a**2+1/b**2)*np.sqrt(2*9.81*.65*dT/268)*3600; c = 420+13e3*n/q*(1-np.exp(-q/vol*8)); out['co2'][f'{n}|{name}'] = c; print(f' CO2 after 8 h, {n} sleeping, {name}: {c:.0f} ppm')
         out['co2'][f'{n}|sealed'] = c = 420+13e3*n*8/vol; print(f' CO2 after 8 h, {n} sleeping, sealed: {c:.0f} ppm')
     json.dump(out, open(R+'/results.json', 'w'), indent=1, default=float)
