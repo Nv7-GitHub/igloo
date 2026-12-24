@@ -83,6 +83,18 @@ def in_door(y, z):
     y = np.abs(y); a = DOOR_W/2; b = DOOR_H-DOOR_SPRING
     return (y < a) & ((z < DOOR_SPRING) | ((y/a)**2+(np.maximum(z-DOOR_SPRING, 0)/b)**2 < 1))
 
+def face_line(k):
+    """Inner face of course k on the block centre line: (r, z) at the bottom and top edge."""
+    lo, hi, _ = course_angles(k); return np.array(point(k, 0, lo, 0)), np.array(point(k, 0, hi, 0))
+def tape():
+    """Distance from the centre screw (floor level) to the top inner edge of each course, mid-block."""
+    return [float(np.hypot(*face_line(k)[1])) for k in range(6)]
+def prop(k, foot):
+    """Prop from the floor at radius `foot` to mid-face of course k: length, and bevel angle of its top end."""
+    a, b = face_line(k); m = (a+b)/2; d = m-[foot, 0]; return float(np.hypot(*d)), float(np.degrees(np.arctan2(d[1], d[0]))-course_angles(k)[2])
+def stand_height(r=6.0):
+    a, b = face_line(5); return float(np.interp(r, [b[0], a[0]], [b[1], a[1]]))
+
 def summary():
     out = []
     for k in range(6):
@@ -105,3 +117,4 @@ if __name__ == '__main__':
     for k in range(1,6):
         a=ph[k-1]+(np.arange(N[k-1])+.5)*2*np.pi/N[k-1]; b=ph[k]+(np.arange(N[k])+.5)*2*np.pi/N[k]
         d=np.abs((a[:,None]-b[None]+np.pi)%(2*np.pi)-np.pi).min(0)*point(k,0,DTH*k,4)[0]; print('course',k+1,'min joint offset in',round(d.min(),1),'n<2in',(d<2).sum())
+    print('tape, centre screw to top inner edge, in', [round(x,1) for x in tape()]); print('props: course 4 foot 6.7 in', prop(3, 6.7), ' course 5 foot 3.7 in', prop(4, 3.7)); print('crown stand height', round(stand_height(),1), 'course tops at height', [round(face_line(k)[1][1],1) for k in range(6)])

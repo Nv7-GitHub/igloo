@@ -18,8 +18,8 @@ for y in range(1980, 2027):
         if snow[day-pd.Timedelta(days=1):day].sum() < 3: continue
         w = slice(day+pd.Timedelta(days=1), day+pd.Timedelta(days=9)); m = melt[w]
         if m.isna().any(): continue
-        # days 1-6 make + build, 7 proof test, 8-9 sleep: need <1.5 in melt before the test, <=2 total, no big rain
-        c = m.cumsum().values; good = c[6] < 1.5 and c[8] < 2.0 and rain[w].max() < .25 and (lo[w].iloc[:7] <= -3).sum() >= 4
+        # days 1-7 make + build, 8 tests, 9 first night: need <1.5 in melt before the tests, <2 in total, no big rain
+        c = m.cumsum().values; good = c[7] < 1.5 and c[8] < 2.0 and rain[w].max() < .25 and (lo[w].iloc[:7] <= -3).sum() >= 4
         if good: best = str(day.date()); break
     rows.append((y, best, y in EN))
 r = pd.DataFrame(rows, columns=['year','start','elnino']); n = r.start.notna()

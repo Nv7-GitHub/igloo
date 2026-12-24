@@ -84,7 +84,7 @@ def mold(k):
     b = a.copy(); b.apply_transform(np.diag([-1., 1, 1, 1])); trimesh.repair.fix_normals(b); ms.append(('liner side', b))
     MESHES[f'mold{k+1}'] = ms; return parts
 
-# ---------- door liner (stays in the wall) and hatch ----------
+# ---------- door liner (stays in the wall) ----------
 DEEP = T+COLLAR; ZD = (.6, DEEP/2, DEEP-.6); RD = DOOR_W/2-HB; FW = 1.5
 def door():
     out = Point(0, DOOR_SPRING).buffer(RD, 64).union(box(-RD, 0, RD, DOOR_SPRING)); out = out.intersection(box(-30, 0, 30, 40))
@@ -124,35 +124,27 @@ def skylight():
     z = (RM+T)*np.sin(rad(72))+PLY/2; M = lambda dz: np.array([[1,0,0,0],[0,1,0,0],[0,0,1,z+dz],[0,0,0,1.]])
     MESHES['skylight'] = [('ring', solid(half, PLY, M(0))), ('ring', solid(rotate(half, 180, origin=(0, 0)), PLY, M(0))), ('acrylic disc', solid(disc, .093, M(PLY/2+.05))), ('rain cap', solid(cap, PLY, M(PLY/2+.1+1.5+PLY/2)))]
     return [Part('skylight half ring', 'ply', half, 2, 'sits on the snow round the top hole'), Part('ring tie', 'ply', tie, 2, 'screw under the two ring joints'), Part('skylight disc', 'acr', disc, 1, 'five 1.6 in vent holes'),
-            Part('rain cap', 'ply', cap, 1, 'on four 1.5 in offcuts of furring strip, open all round')]
+            Part('rain cap', 'ply', cap, 1, 'first used as the top of the crown stand; then on four 1.5 in offcuts of furring strip, open all round')]
 
-# ---------- placing jig, props, cleats, test gear ----------
+# ---------- centre plate, props, cleats, test gear ----------
 def tools():
     bolt = lambda x, y, r=.13: Point(x, y).buffer(r, 16)
-    arm = box(-1.25, -1.25, 15.25, 1.25).difference(unary_union([bolt(0, 0), bolt(14, 0), bolt(14, .8, .085), bolt(14, -.8, .085), bolt(12, .8, .085), bolt(12, -.8, .085)]))
     puck = Point(0, 0).buffer(3, 48).difference(unary_union([bolt(0, 0)]+[bolt(2.3*np.cos(a), 2.3*np.sin(a), .13) for a in np.arange(4)*np.pi/2]))
-    prot = Point(0, 0).buffer(5.2, 64).intersection(box(-6, -1, 6, 6)).difference(bolt(0, 0))
-    marks = tuple((np.array([[3.4*np.cos(rad(a)), 3.4*np.sin(rad(a))], [5.0*np.cos(rad(a)), 5.0*np.sin(rad(a))]]), str(i+1)) for i, a in enumerate((6, 18, 30, 42, 54, 66)))
-    head = box(-5.2, 0, 5.2, 3).difference(unary_union([bolt(-.4, 1, .085), bolt(.4, 2, .085)])); 
-    pad = box(0, 0, 4, 4).difference(unary_union([box(1.6-.375-SW+.55-.1, 1, 1.6-.375+.55-.1, 3), box(2.425, 1, 2.425+SW, 3)]))
-    fin = Polygon([(0, 0), (3, 0), (3, 2.6), (1.9, 3.6), (1.1, 3.6), (0, 2.6)]).union(box(.51, -PLY, 2.49, .1)).difference(bolt(1.5, 2.4))
+    pad = box(0, 0, 4, 4).difference(unary_union([bolt(2, 1.6, .085), bolt(2, 2.4, .085)]))
     teeth = [(0, 0)]+[q for i in range(6) for q in ((i*.5+.25, -.45), ((i+1)*.5, 0))]+[(3, 1.7)]+[q for i in range(6) for q in ((3-i*.5-.25, 2.15), (3-(i+1)*.5, 1.7))]
     cl = Polygon(teeth)
-    P = [Part('jig arm', 'ply', arm, 1, 'turns on the centre bolt; holes exactly 14 in apart'), Part('jig centre plate', 'ply', puck, 1, 'spike to the ground at the dome centre'),
-         Part('jig protractor', 'ply', prot, 1, 'engraved course angles', marks), Part('jig head', 'ply', head, 1, 'screw square across the far end of the 1x2'),
-         Part('prop pad', 'ply', pad, 12, 'presses on the block'), Part('prop fin', 'ply', fin, 24, 'two per pad, 1x2 bolts between them'), Part('cleat', 'ply', cl, 52, 'half in each bed: two per block in courses 4 and 5, one per block in course 6'),
+    P = [Part('centre plate', 'ply', puck, 1, 'freeze it to the ground at the dome centre; hook the tape measure on a screw in the middle hole'),
+         Part('prop pad', 'ply', pad, 22, 'screw to the 18 degree end of each prop'), Part('cleat', 'ply', cl, 52, 'half in each bed: two per block in courses 4 and 5, one per block in course 6'),
          Part('test mold side narrow', 'ply', box(0, 0, 5, 10), 2, '5 x 5 x 10 in test pillar'), Part('test mold side wide', 'ply', box(0, 0, 5+2*PLY, 10), 2, 'held by the two bands, no glue'),
          Part('test mold band', 'ply', box(0, 0, 8.4, 8.4).difference(box(1.5-.02, 1.5-.02, 1.5+5+2*PLY+.03, 1.5+5+2*PLY+.03)), 2, 'slides off to free the pillar'),
          Part('load tray', 'ply', box(0, 0, 13, 9).difference(unary_union([bolt(x, y, .25) for x in (1, 12) for y in (1, 8)])), 2, 'hangs under each end of the test beam; screw two furring battens under it'),
          Part('load pad', 'ply', box(0, 0, 11, 4.5), 4, 'glue in pairs; under the test beam'), Part('fit gauge', 'ply', box(0, 0, 5, 1.6).difference(unary_union([box(.4+i*.7, .8, .4+i*.7+w, 1.7) for i, w in enumerate((.195, .205, .215, .225, .235, .245))])), 1, 'cut first: pick the slot that slides on snugly')]
-    fr = [(1.6-.375+.45-SW/2), 2.425+SW/2]; ms = [('prop pad', solid(pad, PLY))]
-    for x in fr: ms.append(('prop fin', solid(fin, PLY, frame((x, .5, PLY/2), (0, 1, 0), (0, 0, 1)))))
-    MESHES['prop'] = ms
     a, b = 5, 5+2*PLY; ms = []
     for s in (-1, 1):
         ms.append(('test side', solid(box(-2.5, 0, 2.5, 10), PLY, frame((0, s*(2.5+PLY/2+.001), 0), (1, 0, 0), (0, 0, 1)))))
         ms.append(('test side', solid(box(-b/2, 0, b/2, 10), PLY, frame((s*(2.5+PLY/2+.001), 0, 0), (0, 1, 0), (0, 0, 1)))))
-    MESHES['testmold_raw'] = ms
+    for z in (2, 8): ms.append(('test band', solid(translate(box(0, 0, 8.4, 8.4).difference(box(1.48, 1.48, 1.53+b, 1.53+b)), -1.505-b/2, -1.505-b/2), PLY, np.array([[1,0,0,0],[0,1,0,0],[0,0,1,z],[0,0,0,1.]]))))
+    MESHES['test mold'] = ms
     return P
 
 def all_parts():

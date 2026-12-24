@@ -1,5 +1,5 @@
 {
- "parts": 243,
+ "parts": 226,
  "sheets": {
   "sheet_ply_01": [
    "M3 collar A",
@@ -22,10 +22,10 @@
   "sheet_ply_03": [
    "M3 collar C",
    "load tray",
-   "jig arm",
-   "rib",
-   "rib",
-   "door knee plate"
+   "door stringer",
+   "door stringer",
+   "door leg",
+   "rib"
   ],
   "sheet_ply_04": [
    "M4 collar A",
@@ -40,14 +40,14 @@
   ],
   "sheet_ply_06": [
    "M4 collar C",
-   "door stringer",
-   "door stringer",
    "door arc",
-   "jig protractor",
-   "door splice",
+   "door arc",
+   "door leg",
+   "rib",
+   "rib",
+   "rib",
    "door knee plate",
-   "prop fin",
-   "cleat"
+   "fit gauge"
   ],
   "sheet_ply_07": [
    "M1 collar A",
@@ -63,72 +63,78 @@
    "rib",
    "rib",
    "rib",
+   "door splice",
    "door knee plate",
    "door knee plate",
-   "door knee plate",
-   "door knee plate",
-   "ring tie"
+   "ring tie",
+   "cleat"
   ],
   "sheet_ply_09": [
    "M1 collar C",
    "door arc",
    "door arc",
-   "jig head",
    "rib",
    "rib",
    "rib",
    "rib",
    "rib",
-   "fit gauge"
+   "rib",
+   "rib",
+   "door knee plate",
+   "door knee plate"
   ],
   "sheet_ply_10": [
    "M2 collar A",
    "load pad",
    "test mold side wide",
-   "door leg",
-   "door leg"
+   "rib",
+   "rib",
+   "cleat"
   ],
   "sheet_ply_11": [
    "M2 collar B",
-   "door arc",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "prop fin"
-  ],
-  "sheet_ply_12": [
-   "M2 collar C",
    "test mold side wide",
    "test mold side narrow",
    "test mold side narrow",
    "rib",
+   "door knee plate"
+  ],
+  "sheet_ply_12": [
+   "M2 collar C",
+   "test mold band",
+   "test mold band",
    "rib",
-   "rib"
+   "rib",
+   "rib",
+   "rib",
+   "prop pad",
+   "prop pad"
   ],
   "sheet_ply_13": [
    "M5 collar A",
-   "test mold band",
    "rib",
    "rib",
    "rib",
    "rib",
-   "prop pad"
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib"
   ],
   "sheet_ply_14": [
    "M5 collar B",
-   "test mold band",
    "rib",
    "rib",
    "rib",
    "rib",
    "rib",
    "rib",
-   "prop pad"
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib"
   ],
   "sheet_ply_15": [
    "M5 collar C",
@@ -144,7 +150,7 @@
    "rib",
    "rib",
    "rib",
-   "prop fin"
+   "cleat"
   ],
   "sheet_ply_16": [
    "M6 collar A",
@@ -152,26 +158,23 @@
    "rib",
    "rib",
    "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
-   "rib",
+   "centre plate",
+   "prop pad",
+   "cleat",
+   "cleat",
+   "cleat",
    "cleat"
   ],
   "sheet_ply_17": [
    "M6 collar B",
-   "rib",
-   "rib",
-   "rib",
-   "jig centre plate",
    "prop pad",
    "prop pad",
-   "prop fin",
-   "prop fin",
-   "prop fin",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "cleat",
    "cleat"
   ],
   "sheet_ply_18": [
@@ -183,28 +186,34 @@
    "prop pad",
    "prop pad",
    "prop pad",
-   "prop fin",
-   "prop fin",
+   "cleat",
+   "cleat",
+   "cleat",
    "cleat"
   ],
   "sheet_ply_19": [
    "prop pad",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
-   "prop fin",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
    "cleat",
    "cleat",
    "cleat",
@@ -224,32 +233,6 @@
    "cleat"
   ],
   "sheet_ply_20": [
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
-   "cleat",
    "cleat",
    "cleat",
    "cleat",
@@ -320,8 +303,7 @@
   "mold6": [],
   "door": [],
   "skylight": [],
-  "prop": [],
-  "testmold_raw": []
+  "test mold": []
  },
  "blocks": {
   "1": {
@@ -368,7 +350,7 @@
   }
  },
  "cut_inches": {
-  "ply": 6916.62662967032,
+  "ply": 6577.900940165269,
   "hb": 1253.500233707873,
   "acr": 62.381818866619916
  }

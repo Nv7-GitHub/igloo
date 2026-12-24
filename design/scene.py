@@ -29,7 +29,6 @@ def build():
         for t in (lo+.12, hi-.12):
             for p in np.linspace(-h*.985, h*.985, 7): u, w = local(0, p, t, d); v.append((u, w, d))
     S['moldblock'] = tri(np.array(v), F)
-    for j, (n, m) in enumerate(pt.MESHES['prop']): S[f'prop_{j:02d}_{n}'] = m
     return S
 if __name__ == '__main__':
     S = build(); d = {}

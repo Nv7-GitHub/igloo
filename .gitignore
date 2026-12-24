@@ -3,3 +3,4 @@ __pycache__/
 # Papers are copyrighted and this repo is public
 papers/*.pdf
 out/scene.npz
+out/frames/
