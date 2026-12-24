@@ -60,7 +60,7 @@ After two cold nights:
 3. Knock out the bottom spacers the same way. You should now see a gap all along the roof.
 4. **If the wood hangs up,** push down on the ties from outside with the pole, or tap the legs. Do not crawl in to free it. If it still will not drop, do not sleep in it.
 5. Tie a string between the tops of the two end walls. Measure from it to the top of the snow and write that down.
-6. **Test it with nobody inside.** Lay a 14 in square board on top, in the middle. One person gets on from a stepladder, then a second, for about 300 lb in all. Stay 10 minutes. Keep 2 ft away from the ends.
+6. **Test it with nobody inside.** Press a 14 in square board into the snow on top, in the middle, until it sits level and cannot slide. One person gets on from a stepladder, then a second, for about 300 lb in all. Stay 10 minutes. Keep 2 ft away from the ends.
 
 **Pass:** no crack and less than 1/4 in of drop. **Fail, or a crack at any step:** nobody goes in. Knock it down from outside.
 
