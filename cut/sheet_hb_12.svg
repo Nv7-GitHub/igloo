@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23.75in" height="17.95in" viewBox="0 0 23.75 17.95">
+<g fill="none" stroke-width="0.01">
+<text x="5.563" y="13.802" font-size="0.375" fill="#000" stroke="none">M5 liner side</text>
+<text x="5.551" y="5.571" font-size="0.375" fill="#000" stroke="none">M6 liner side</text>
+<text x="16.281" y="11.041" font-size="0.375" fill="#000" stroke="none">M6 liner side</text>
+<path class="CUT_1" stroke="#ff0000" d="M1.1302,17.8700L0.0800,9.7347L13.3453,9.7347L12.6845,17.8700L1.1302,17.8700Z"/>
+<path class="CUT_1" stroke="#ff0000" d="M1.1664,9.6200L0.0800,1.5213L13.2813,1.5213L12.6640,9.6200L1.1664,9.6200Z"/>
+<path class="CUT_1" stroke="#ff0000" d="M21.5787,16.7836L13.4800,17.8700L13.4800,4.6687L21.5787,5.2860L21.5787,16.7836Z"/></g></svg>

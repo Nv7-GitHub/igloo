@@ -1,0 +1,375 @@
+{
+ "parts": 243,
+ "sheets": {
+  "sheet_ply_01": [
+   "M3 collar A",
+   "skylight half ring",
+   "door stringer",
+   "door stringer",
+   "rib",
+   "door splice",
+   "ring tie"
+  ],
+  "sheet_ply_02": [
+   "M3 collar B",
+   "skylight half ring",
+   "door stringer",
+   "door stringer",
+   "door leg",
+   "rib",
+   "door splice"
+  ],
+  "sheet_ply_03": [
+   "M3 collar C",
+   "load tray",
+   "jig arm",
+   "rib",
+   "rib",
+   "door knee plate"
+  ],
+  "sheet_ply_04": [
+   "M4 collar A",
+   "load tray",
+   "door leg"
+  ],
+  "sheet_ply_05": [
+   "M4 collar B",
+   "rain cap",
+   "door leg",
+   "rib"
+  ],
+  "sheet_ply_06": [
+   "M4 collar C",
+   "door stringer",
+   "door stringer",
+   "door arc",
+   "jig protractor",
+   "door splice",
+   "door knee plate",
+   "prop fin",
+   "cleat"
+  ],
+  "sheet_ply_07": [
+   "M1 collar A",
+   "load pad",
+   "load pad",
+   "load pad",
+   "door leg"
+  ],
+  "sheet_ply_08": [
+   "M1 collar B",
+   "door arc",
+   "door arc",
+   "rib",
+   "rib",
+   "rib",
+   "door knee plate",
+   "door knee plate",
+   "door knee plate",
+   "door knee plate",
+   "ring tie"
+  ],
+  "sheet_ply_09": [
+   "M1 collar C",
+   "door arc",
+   "door arc",
+   "jig head",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "fit gauge"
+  ],
+  "sheet_ply_10": [
+   "M2 collar A",
+   "load pad",
+   "test mold side wide",
+   "door leg",
+   "door leg"
+  ],
+  "sheet_ply_11": [
+   "M2 collar B",
+   "door arc",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "prop fin"
+  ],
+  "sheet_ply_12": [
+   "M2 collar C",
+   "test mold side wide",
+   "test mold side narrow",
+   "test mold side narrow",
+   "rib",
+   "rib",
+   "rib"
+  ],
+  "sheet_ply_13": [
+   "M5 collar A",
+   "test mold band",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "prop pad"
+  ],
+  "sheet_ply_14": [
+   "M5 collar B",
+   "test mold band",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "prop pad"
+  ],
+  "sheet_ply_15": [
+   "M5 collar C",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "prop fin"
+  ],
+  "sheet_ply_16": [
+   "M6 collar A",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "rib",
+   "cleat"
+  ],
+  "sheet_ply_17": [
+   "M6 collar B",
+   "rib",
+   "rib",
+   "rib",
+   "jig centre plate",
+   "prop pad",
+   "prop pad",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "cleat"
+  ],
+  "sheet_ply_18": [
+   "M6 collar C",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop pad",
+   "prop fin",
+   "prop fin",
+   "cleat"
+  ],
+  "sheet_ply_19": [
+   "prop pad",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "prop fin",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat"
+  ],
+  "sheet_ply_20": [
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat",
+   "cleat"
+  ],
+  "sheet_hb_01": [
+   "door skin"
+  ],
+  "sheet_hb_02": [
+   "door skin"
+  ],
+  "sheet_hb_03": [
+   "door skin"
+  ],
+  "sheet_hb_04": [
+   "M3 liner lower bed",
+   "M4 liner lower bed"
+  ],
+  "sheet_hb_05": [
+   "M1 liner lower bed",
+   "M1 liner upper bed",
+   "M6 liner upper bed"
+  ],
+  "sheet_hb_06": [
+   "M2 liner lower bed",
+   "M5 liner lower bed"
+  ],
+  "sheet_hb_07": [
+   "M2 liner upper bed",
+   "M3 liner upper bed"
+  ],
+  "sheet_hb_08": [
+   "M4 liner upper bed",
+   "M6 liner lower bed",
+   "M5 liner upper bed"
+  ],
+  "sheet_hb_09": [
+   "M1 liner side",
+   "M1 liner side",
+   "M3 liner side"
+  ],
+  "sheet_hb_10": [
+   "M3 liner side",
+   "M4 liner side",
+   "M4 liner side"
+  ],
+  "sheet_hb_11": [
+   "M2 liner side",
+   "M2 liner side",
+   "M5 liner side"
+  ],
+  "sheet_hb_12": [
+   "M5 liner side",
+   "M6 liner side",
+   "M6 liner side"
+  ],
+  "sheet_acr_01": [
+   "skylight disc"
+  ]
+ },
+ "clashes": {
+  "mold1": [],
+  "mold2": [],
+  "mold3": [],
+  "mold4": [],
+  "mold5": [],
+  "mold6": [],
+  "door": [],
+  "skylight": [],
+  "prop": [],
+  "testmold_raw": []
+ },
+ "blocks": {
+  "1": {
+   "block_lb": 30.6,
+   "draft_deg": [
+    11.3,
+    6.1
+   ]
+  },
+  "2": {
+   "block_lb": 28.7,
+   "draft_deg": [
+    11.1,
+    6.2
+   ]
+  },
+  "3": {
+   "block_lb": 29.0,
+   "draft_deg": [
+    11.8,
+    6.3
+   ]
+  },
+  "4": {
+   "block_lb": 27.2,
+   "draft_deg": [
+    12.1,
+    6.5
+   ]
+  },
+  "5": {
+   "block_lb": 22.5,
+   "draft_deg": [
+    12.0,
+    6.6
+   ]
+  },
+  "6": {
+   "block_lb": 13.5,
+   "draft_deg": [
+    11.1,
+    6.6
+   ]
+  }
+ },
+ "cut_inches": {
+  "ply": 6916.62662967032,
+  "hb": 1253.500233707873,
+  "acr": 62.381818866619916
+ }
+}

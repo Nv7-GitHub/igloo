@@ -14,6 +14,7 @@ N = [16, 16, 14, 12, 10, 8]   # blocks per course, bottom to top
 JOINT = 0.25         # slush joint (1/8 per face = mold liner thickness)
 RHO = 480.0          # design block density kg/m3
 DOOR_W, DOOR_H, DOOR_SPRING = 24.0, 23.0, 11.0
+COLLAR, COLLAR_REACH = 6.0, 12.0   # extra snow packed round the doorway outside: thickness, reach from the opening
 IN = 0.0254
 LB = 0.45359237
 rad = np.radians

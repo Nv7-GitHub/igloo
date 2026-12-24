@@ -27,7 +27,7 @@ for tf in (25, 20, 10):
 R = lambda z: (np.sqrt(RM**2-z**2)-E)*IN
 z = np.linspace(0, np.sin(rad(72))*RM, 400); r = R(z); A = np.sum(2*np.pi*(r[1:]+r[:-1])/2*np.hypot(np.diff(r), np.diff(z)*IN)); V = np.trapezoid(np.pi*r*r, z*IN)
 print(f'inside wall area {A:.1f} m2, volume {V:.2f} m3'); res['area'], res['vol'] = A, V
-def ua(t_in=8., vent=13.):       # t inches, vent m3/h
+def ua(t_in=8., vent=6.):       # t inches, vent m3/h (see section 3)
     k = k_snow(RHO); lm = np.sqrt(1.25)     # mean-area correction for a thick shell
     wall = A/(1/8+t_in*IN/k/lm+1/20); floor = np.pi*(42*IN)**2/(1/8+0.0254/0.029+.3)*.5
     sky = np.pi*(4.5*IN)**2*3; door = 24*23*.0254**2*2.0; return wall, floor, sky, door, vent*.335
@@ -41,13 +41,20 @@ res['windchill'] = {t: wc(t,15) for t in (0,10,20)}
 # insulation needed: skin 33C, dry heat loss 40 W/m2 asleep
 for t in (10,20,30):
     ti = C(night(t)); clo = (33-ti)/40/.155; res.setdefault('clo',{})[t] = clo; print(f'  outside {t}F: sleeper needs {clo:.1f} clo total')
-# 3. CO2, sleeping person 13 L/h
-def co2(ach_m3h, hrs=8): 
-    q = ach_m3h; g = 13e3; ss = g/q; return 420+ss*(1-np.exp(-q/V*hrs))
-res['co2'] = {v: co2(v) for v in (.5,2,5,13)}; print('CO2 ppm after 8 h by vent flow m3/h', {a: round(b) for a,b in res['co2'].items()})
-g=9.81; dT=4; h=1.2; Av=3*np.pi*(.5*IN)**2                      # 3 one-inch skylight holes, stack flow
-flow = .6*Av/np.sqrt(1)*np.sqrt(2*g*h*dT/268)*3600; res['vent_flow']=flow; print(f'stack flow through 3x1 in holes {flow:.1f} m3/h -> CO2 {co2(flow):.0f} ppm'); res['co2_design']=co2(flow)
-# 4. Melt off the outside: degree-day factor 4 mm water/C/day, exposed, and x0.35 under white tarp
+# 3. CO2. Sleeping adult about 13 L/h (ASSUMPTION, textbook value, not from papers/).
+NV, DV, HV = 5, 1.6, 1.2          # holes in the skylight disc, their diameter (in), height above the low inlet (m)
+def co2(q, hrs=8, gen=13e3): return 420+gen/q*(1-np.exp(-q/V*hrs))
+def stack(n=NV, dia=DV, dT=3.0, inlet_ratio=2.5, cd=.6):
+    """Warm air out of the top holes, cold air in by the door vent. Two openings in series. m3/h."""
+    a = n*np.pi*(dia/2*IN)**2; ai = a*inlet_ratio; ae = 1/np.sqrt(1/a**2+1/ai**2); return cd*ae*np.sqrt(2*9.81*HV*dT/268)*3600
+res['co2'] = {v: co2(v) for v in (.5,2,5,13)}; res['co2_design'] = {}
+for name, k in {'old: 3 holes of 1 in':dict(n=3,dia=1.), 'design: 5 holes of 1.6 in, 25 sq in low inlet':{}, 'design, 3 of 5 holes frosted shut':dict(n=2,inlet_ratio=6.25),
+                'design, inlet 80% blocked by snow':dict(inlet_ratio=.5), 'design, only 1 C warmer inside':dict(dT=1.)}.items():
+    q = stack(**k); res['co2_design'][name] = dict(flow=q, ppm=co2(q)); print(f'  {name}: {q:.1f} m3/h -> {co2(q):.0f} ppm after 8 h')
+sealed = 13e3*8/V+420; res['co2_design']['sealed'] = sealed; print(f'  everything sealed, 8 h: {sealed:.0f} ppm = {sealed/1e4:.1f}% (dangerous)')
+# check of the wall model: Kershaw et al. 1996 p.336 measured 2.24 W/m2/C through 14.7 cm walls (Table 3 density 377-416)
+km = 1/(1/8+.147/k_snow(400)+1/20); res['wall_check'] = dict(model=km, measured=2.24); print(f'wall loss check: model {km:.2f}, Kershaw measured 2.24 W/m2/C')
+# 4. Melt off the outside. Degree-day factor: USDA NEH Part 630 ch.11: 2.74 mm water/C/day typical, range 1.6 to 6.0. No credit for a tarp: no source.
 for f in (35,40,45,50):
-    m = 4*C(f)/RHO*1000/25.4; res.setdefault('melt',{})[f]=m; print(f'  day averaging {f}F: {m:.1f} in/day of wall lost bare, {m*.5:.1f} shaded')
-json.dump(res, open('out/thermal.json','w'), indent=1)
+    m = {d: d*C(f)/RHO*1000/25.4 for d in (1.6, 2.74, 4.0, 6.0)}; res.setdefault('melt',{})[f] = m; print(f'  day averaging {f}F: {m[2.74]:.1f} in/day typical, {m[6.0]:.1f} worst (planning value {m[4.0]:.1f})')
+json.dump(res, open(os.path.join(os.path.dirname(__file__), '..', 'out', 'thermal.json'), 'w'), indent=1)

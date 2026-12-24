@@ -8,7 +8,9 @@ p = d.pivot(index='DATE', columns='ELEMENT', values='DATA_VALUE'); p.index = pd.
 hi, lo = p.TMAX/10, p.TMIN/10; mean = (hi+lo)/2; snow = p.SNOW.fillna(0)/25.4; rain = np.where(mean > 1, p.PRCP.fillna(0)/254, 0)
 melt = 4*mean.clip(lower=0)/480*1000/25.4 + rain*25.4*4186*np.maximum(mean,0)/334e3/480*1000/25.4      # in/day, bare
 rain = pd.Series(rain, p.index)
-EN = {1983,1987,1992,1995,1998,2003,2005,2007,2010,2015,2016,2019,2024}
+# Winters (named by their January) with Dec-Feb ONI >= +0.5 C, NOAA CPC oni.ascii.txt, read 2026-12-24.
+ONI = {1980:.62,1983:2.14,1987:1.18,1988:.63,1992:1.54,1995:.88,1998:2.22,2003:.90,2005:.62,2007:.62,2010:1.47,2015:.73,2016:2.50,2019:.99,2020:.71,2024:1.84}
+EN = set(ONI)
 rows = []
 for y in range(1980, 2027):
     best = None
@@ -22,5 +24,6 @@ for y in range(1980, 2027):
     rows.append((y, best, y in EN))
 r = pd.DataFrame(rows, columns=['year','start','elnino']); n = r.start.notna()
 print(r[n].to_string()); print('winters with a usable 9-day window:', n.sum(), 'of', len(r)); print('El Nino winters:', (n & r.elnino).sum(), 'of', r.elnino.sum())
+strong = r.year.map(lambda y: ONI.get(y, 0) >= 1.5); print('strong El Nino winters (ONI >= 1.5):', (n & strong).sum(), 'of', strong.sum())
 j = p[(p.index.month == 1) & (p.index.year >= 1996)]; print('Jan mean hi/lo F since 1996', round(j.TMAX.mean()/10*1.8+32,1), round(j.TMIN.mean()/10*1.8+32,1))
-json.dump(dict(n=int(n.sum()), total=len(r), en=int((n&r.elnino).sum()), en_total=int(r.elnino.sum()), years=[[int(a),b,bool(c)] for a,b,c in rows]), open('out/weather.json','w'))
+json.dump(dict(n=int(n.sum()), total=len(r), en=int((n&r.elnino).sum()), en_total=int(r.elnino.sum()), strong=int((n&strong).sum()), strong_total=int(strong.sum()), years=[[int(a),b,bool(c)] for a,b,c in rows]), open(os.path.join(os.path.dirname(__file__), '..', 'out', 'weather.json'), 'w'))
