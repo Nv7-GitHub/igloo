@@ -4,3 +4,6 @@ __pycache__/
 papers/*.pdf
 out/scene.npz
 out/frames/
+old_dome/out/scene.npz
+__pycache__/
+old_dome/out/frames/

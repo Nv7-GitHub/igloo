@@ -1,4 +1,4 @@
-# Handoff: igloo for Briggs Field
+# Handoff: igloo for Briggs Field (replaced: see ../README.md)
 
 State on 2026-12-24: design, simulations, cut files, parts list, build guide, pictures and animation are done.
 **Nothing has been cut, built or tested in snow.** Start with [docs/build_guide.md](docs/build_guide.md); sources are in
