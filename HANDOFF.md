@@ -23,6 +23,19 @@ laser files, pictures, animation and the build guide are **not started**. Nothin
   courses 3-6 still have 4 joints each within 2 in of a joint below.
 - About 2,000 lb of snow in total. Arched door 24 x 23 in. Skylight hole 6.6 in inside, 11.6 in outside.
 
+## Why these choices
+- **Ram and demold, not flood and freeze.** The user's idea was to fill molds, add water and freeze overnight. The
+  freezing model says days per block in Boston, and it needs far more water than buckets can supply. Demolding
+  at once also means one mold per course is enough.
+- **Pointed dome, not a hemisphere.** Lower outward thrust and more headroom. Young snow may have almost no tensile
+  strength, so the shape has to stand in compression alone.
+- **Conical beds.** Courses with different block counts still mate at any rotation. Flat beds would leave gaps
+  up to about 1 in in the upper courses.
+- **12 degree courses and these block counts.** Each mold collar should fit the 24 x 18 bed in one piece, and blocks stay
+  near 30 lb or less for one person, lighter toward the top where they are overhead.
+- **Skylight, not a snow cap.** Removes the heaviest overhead lift and gives a place for vents.
+- **Hang the test load from outside.** It proves the dome without anyone on or under it. Standing on the crown risks a fall.
+
 ## Planned, not modelled
 - Process: ram moist snow (about 6% water), demold at once, let blocks harden on the ground.
 - One mold per course: 1/8 in hardboard liner inside three laser-cut 1/4 in ply collars with half-lapped ribs.
