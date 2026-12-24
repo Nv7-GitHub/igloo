@@ -3,7 +3,7 @@ Run: python3 shelter.py   -> strength, warmth, air and weather checks, saved to 
 import os, json, numpy as np
 R = os.path.dirname(os.path.abspath(__file__))
 from solver import Solid, STRENGTH, mohr, crrel_viscosity, G, LB, IN   
-LEG, LENGTH, DROP = 44., 80., 3.0          # A-frame leg, tunnel length, how far the form is lowered
+LEG, LENGTH, DROP = 44., 80., 1.5          # A-frame leg, tunnel length, how far the form is lowered
 FOOT = 1.83                                # square-cut feet hold the bottom edge of the panels this far off the ground
 CROWN, BASE, TOPW = 10., 20., 7.           # snow over the ridge, snow at the foot, half width of the flat top
 W = 23.; H = np.sqrt(LEG**2-W**2)          # half width and height of the A: feet 46 in apart, room for one
@@ -60,18 +60,25 @@ if __name__ == '__main__':
         for T in (-9, -3, -.5): out['sag'][f'{rho}|{T}'] = s = U/crrel_viscosity(rho, T)*86400e3; print(f' sag {rho} kg/m3 {T} C: {s:.1f} mm/day')
     # the wooden form carrying all the snow (before lowering, or if the snow ever fails)
     q = max((np.interp(x, [TOPW, W+BASE], [d.H, 0])-(H+FOOT+DROP)*(1-x/W))*IN*RHO*G for x in np.linspace(TOPW, W-2, 40))*(.25+.5*.75)/47.88   # psf square to the panel; sideways push taken as half the weight
-    leg = q*26.7/12*(LEG/12)**2/8*12/3.06; pan = q*(25.7/12)**2/8*12; out['form'] = dict(psf=q, leg_psi=leg, panel_inlb_ft=pan)
+    leg = q*20/12*(LEG/12)**2/8*12/3.06; pan = q*(19.3/12)**2/8*12; out['form'] = dict(psf=q, leg_psi=leg, panel_inlb_ft=pan)
     print(f' form: {q:.0f} psf, 2x4 legs {leg:.0f} psi (allowed about 1500: No.2 SPF 875 x 1.5 size x 1.15 snow), OSB {pan:.0f} in-lb/ft (7/16 in is allowed about 385, 443 for snow)')
+    # air. Each end has an open triangle above the door (tip cut off 12 in, door stood on 1.5 in blocks) and a 1.5 in gap below it
+    def flow(ends, dT, low=True, Cd=.6):
+        """Fresh air in, m3/s: warm air leaves high, cold air comes in low, with no wind."""
+        h = 12-1.5; z1 = (np.arange(400)+.5)/400*h; z2 = (np.arange(60)+.5)/60*1.5
+        z = np.r_[32-h+z1, z2]*IN; a = np.r_[46*(h-z1)/32*h/400, np.full(60, 36.*1.5/60)*low]*IN**2*ends; lo, hi = 0., 32*IN
+        for _ in range(60):                                       # find the height where air stops leaving and starts coming in
+            n = (lo+hi)/2; v = Cd*np.sign(z-n)*np.sqrt(2*G*dT/268*abs(z-n)); lo, hi = (n, hi) if (v*a).sum() > 0 else (lo, n)
+        return (v*a)[v > 0].sum()
+    vol = 1.24; out['co2'] = {}                                   # room air less the sleeper, m3. 13 L/h of CO2 per sleeper
+    for name, k in {'all open': (2, 3), 'one end shut': (1, 3), 'both low gaps blocked': (2, 3, False), 'both low gaps blocked, almost no warmth': (2, 1, False),
+                    'both low gaps blocked, one end shut': (1, 3, False), 'both low gaps blocked, one end shut, almost no warmth': (1, 1, False)}.items():
+        q = flow(*k)*3600; out['co2'][name] = c = 420+13e3/q*(1-np.exp(-q/vol*8)); print(f' CO2 after 8 h, {name}: {c:.0f} ppm')
+    out['co2']['sealed'] = c = 420+13e3*8/vol; print(f' CO2 after 8 h, sealed: {c:.0f} ppm')
     # warmth
-    ks = 2.5e-6*RHO**2-1.23e-4*RHO+.024; i, o = outline(); ft2 = .0929
-    t = 13*IN                                                     # average snow thickness square to the wall
-    wall = 2*LEG*LENGTH*IN**2/(1/8+.011/.13+.15+t/ks+1/20); ends = 2*W*H*IN**2/(1/8+.011/.13+1/20); floor = 2*W*LENGTH*IN**2/(1/8+1+.3)*.5; vent = 12*.335
-    tot = wall+ends+floor+vent; out['warmer_F'] = {n: 75*n/tot*1.8 for n in (1,)}
-    print(f' heat loss W/K: snow walls {wall:.1f}, wooden ends {ends:.1f}, floor {floor:.1f}, air {vent:.1f} -> warmer inside by {out["warmer_F"][1]:.0f} F')
-    # air: each end has a triangle 5.5 in tall above the door and a 1.5 x 38 in gap below it. 13 L/h of CO2 per sleeper
-    vol = W*H*LENGTH*IN**3; top = 5.5*5.5*W/H*IN**2; bot = 57*IN**2; out['co2'] = {}
-    for n in (1,):
-        for name, (a, b, dT) in {'all open': (2*top, 2*bot, 3), 'one end buried': (top, bot, 3), 'one end buried, almost no warmth': (top, bot, 1), 'one end buried, other 80% blocked': (.2*top, .2*bot, 3)}.items():
-            q = .6/np.sqrt(1/a**2+1/b**2)*np.sqrt(2*9.81*.65*dT/268)*3600; c = 420+13e3*n/q*(1-np.exp(-q/vol*8)); out['co2'][f'{n}|{name}'] = c; print(f' CO2 after 8 h, {n} sleeping, {name}: {c:.0f} ppm')
-        out['co2'][f'{n}|sealed'] = c = 420+13e3*n*8/vol; print(f' CO2 after 8 h, {n} sleeping, sealed: {c:.0f} ppm')
+    ks = 2.5e-6*RHO**2-1.23e-4*RHO+.024; t = 13*IN   # t: average snow thickness square to the wall
+    wall = 2*LEG*LENGTH*IN**2/(1/8+.011/.13+.15+t/ks+1/20); ends = 2*W*H*IN**2/(1/8+.011/.13+1/20); floor = 2*W*LENGTH*IN**2/(1/8+1+.3)*.5
+    dT = 3.
+    for _ in range(50): vent = flow(2, dT)*1300; dT = .5*dT+.5*75/(wall+ends+floor+vent)
+    out['warmer_F'] = dT*1.8; print(f' heat loss W/K: snow walls {wall:.1f}, wooden ends {ends:.1f}, floor {floor:.1f}, air {vent:.1f} -> warmer inside by {dT*1.8:.0f} F')
     json.dump(out, open(R+'/results.json', 'w'), indent=1, default=float)
