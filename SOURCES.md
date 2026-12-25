@@ -1,7 +1,7 @@
 # Where the numbers come from
 
 - **Measured**: somebody measured it, on their snow. Papers are listed in [papers/papers.csv](papers/papers.csv).
-- **Simulated**: our own `shelter.py` and `weather.py`. No better than the numbers fed in.
+- **Simulated**: our own `snow_check.py`, `shelter.py` and `weather.py`. No better than the numbers fed in.
 - **Guess**: no source, or not yet checked on your snow.
 
 **Tested on this shelter: nothing yet.** The checks in [BUILD.md](BUILD.md) are what turn guesses into facts.

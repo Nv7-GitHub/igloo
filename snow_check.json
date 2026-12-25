@@ -1,0 +1,60 @@
+{
+ "full": {
+  "own weight": {
+   "use": 0.7774356385462675,
+   "pull_kPa": 0.6404316452625249,
+   "squeeze_kPa": 16.365563822031387,
+   "stands_at": 1.5,
+   "stands_at_weak_pull": 1.5
+  },
+  "300 lb middle": {
+   "use": 0.869859854311851,
+   "pull_kPa": 1.7124798734026907,
+   "squeeze_kPa": 18.35312609706495,
+   "stands_at": 1.25,
+   "stands_at_weak_pull": 1.0
+  },
+  "300 lb middle, 28 in board": {
+   "use": 0.8703519591137818,
+   "pull_kPa": 0.954832493117452,
+   "squeeze_kPa": 18.35509585441315,
+   "stands_at": 1.25,
+   "stands_at_weak_pull": 1.25
+  },
+  "300 lb 24 in from end": {
+   "use": 0.9841734153969187,
+   "pull_kPa": 1.8511171825771646,
+   "squeeze_kPa": 20.53385980619599,
+   "stands_at": 1.0,
+   "stands_at_weak_pull": 0.75
+  },
+  "300 lb at end": {
+   "use": 1.1341490534985486,
+   "pull_kPa": 4.652986618690145,
+   "squeeze_kPa": 22.6295026864251,
+   "stands_at": 1.0,
+   "stands_at_weak_pull": 0.5
+  }
+ },
+ "sag_in_per_day": {
+  "-9 C": 0.21278840220766598,
+  "-3 C": 0.46242767982925076,
+  "-0.5 C": 0.6325889899222967
+ },
+ "3 in melted": {
+  "own weight": {
+   "use": 0.701788670697534,
+   "pull_kPa": 0.6870084589222132,
+   "squeeze_kPa": 15.034891603673993,
+   "stands_at": 1.5,
+   "stands_at_weak_pull": 1.5
+  },
+  "300 lb middle": {
+   "use": 0.8113463885615702,
+   "pull_kPa": 2.0092012871411087,
+   "squeeze_kPa": 17.35430787788485,
+   "stands_at": 1.25,
+   "stands_at_weak_pull": 0.75
+  }
+ }
+}

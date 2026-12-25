@@ -1,13 +1,14 @@
 item,qty,unit_usd,line_usd,price_checked_2026-12-24
 "7/16 in x 4 x 8 ft OSB, model 386081",4,12.58,50.32,Home Depot live
-"2 x 4 x 8 ft stud, model 058449 (one is the pole)",9,3.98,35.82,Home Depot live
-"1 x 3 x 8 ft furring strip, model 164704",6,2.87,17.22,Home Depot live
+"2 x 4 x 8 ft stud, model 058449 (one is the pole)",7,3.98,27.86,Home Depot live
+"1 x 3 x 8 ft furring strip, model 164704",5,2.87,14.35,Home Depot live
 "Clear plastic sheeting 10 x 25 ft 3.5 mil, model RSHD3510-25C",1,15.98,15.98,Home Depot live
-"1-1/4 in coarse drywall screws 1 lb, model 114CDWS1 (96 needed)",1,5.97,5.97,Home Depot live
-"2-1/2 in wood screws 1 lb, model 212GS1 (70 needed)",1,9.58,9.58,Home Depot live
+"Roll of strong tape",1,6.00,6.00,GUESS
+"1-1/4 in coarse drywall screws 1 lb, model 114CDWS1 (64 needed)",1,5.97,5.97,Home Depot live
+"2-1/2 in wood screws 1 lb, model 212GS1 (62 needed)",1,9.58,9.58,Home Depot live
 "5 gal bucket, model 05GLHD2",1,3.98,3.98,Home Depot live
 "CO2 monitor with alarm, e.g. Inkbird PTH-10C",1,33.00,33.00,NOT LIVE: from a review site. Must pass the cold test in BUILD.md
-Subtotal,,,171.87,
-Massachusetts sales tax 6.25%,,,10.74,
-TOTAL,,,182.61,
-"Borrow or already own: saw, drill, hammer, shovel, stepladder, luggage scale, rope, sign, 2 battery lights, 300 lb of weights, pad and 0 F sleeping bag",,,,not priced
+Subtotal,,,167.04,
+Massachusetts sales tax 6.25%,,,10.44,
+TOTAL,,,177.48,
+"Borrow or already own: saws, drill, hammer, safety glasses, work gloves, long-handled shovel, luggage scale, rope, sign, 2 battery lights, 30 sandbags of 10 lb or less (300 lb; buying them may push the total over $200), pad and 0 F sleeping bag",,,,not priced
