@@ -22,7 +22,7 @@ You build a wooden tent, shovel snow over it, let the snow harden, shave it roun
 | 5 of the 2x4s | Cut two 44 in pieces from each | 10 legs |
 | 1 2x4 and the leg offcuts | Cut 10 at 5 in, 10 at 3-1/2 in | 10 spacers (red in the pictures), 6 packing and 4 door blocks |
 | 1 2x4 | Leave whole | Pole for knocking out the spacers |
-| 3 furring strips | Cut 5 at 44 in | 5 ties |
+| 3 furring strips | Cut 5 at 44 in, and the offcut into 2 at 26 in | 5 ties, 2 height sticks |
 | 2 furring strips | Leave whole | 2 posts for the sag string |
 
 - **Legs:** at one end only, mark 1-3/4 in along one edge, draw a line to the opposite corner, and saw off that wedge. Otherwise the tips poke through the roof.
@@ -61,14 +61,23 @@ Get MIT's permission in writing, including for sleeping there.
    - **Outer sheet:** lay it on top, loose, and tape it to nothing. The snow may freeze to it, so it has to slide off the inner one. Your helper holds it until the end walls are on, and the first snow along both sides holds it after that.
 
    Trim both so they just touch the ground: **no plastic under the snow, or its feet could slide outward.**
-4. Tape plastic over the inner face of each end wall and cut it away at the doorway. Stand one wall across each open end of the tent, with its cut-out over the doorway.
+4. Tape plastic over the inner face of each end wall and cut it away at the doorway.
+   **Draw the snow line on the plastic,** so you never have to measure snow. With the wall lying flat, put a dot on each side of the middle, then join the dots with a curve:
+
+   | Height from the bottom edge | Bottom | 12 in | 24 in | 36 in | 48 in (top) |
+   |---|---|---|---|---|---|
+   | Out from the middle | 41 in | 37 in | 32-1/2 in | 26-1/2 in | 17-1/2 in |
+
+   Tape a 26 in height stick upright to the middle of the outside, with its top 56-1/2 in above the bottom edge.
+
+   Stand one wall across each open end of the tent, with its cut-out over the doorway.
    Drive twelve 1-1/4 in screws into each from outside: six up one side into the leg, and two into each packing block on the other. They come off again on day 3.
 
    ![End walls on](pics/06_end_walls_on.png)
 5. Start with a little snow along both sides, to hold the plastic down. Then pile it in 4 in layers and beat each one down hard, both sides even. **Press the first layer in by hand next to the wood** instead of beating it.
    Before it freezes, look in from both ends and rake out any snow under the roof edge or round the spacers with the pole. Snow there would stop the wood dropping.
-6. Make a rounded heap about 2 in fatter all over than the finished shape: **15-1/2 in thick at the ground and 12-1/2 in over the peak**, a little less at the ends.
-   Finished, that is about 2,000 lb of snow. Share it and take breaks: it is hard on hearts and backs.
+6. **Stop when the snow reaches the line on both walls and the tops of both sticks,** filled straight across between them. That leaves about 2 in or a little more to shave off.
+   It is about 2,500 lb of snow, and about 2,000 lb once shaved. Share it and take breaks: it is hard on hearts and backs.
 
    ![Snow piled](pics/07_snow_piled.png)
 7. Check the snow: pack a 5 gallon bucket the same way. The snow in it must weigh **15 lb or more**. If not, pack harder.
@@ -77,7 +86,7 @@ Get MIT's permission in writing, including for sleeping there.
 ## 5. Day 3: round it, lower the wood, then test it
 After two cold nights, with the wood still up:
 1. **Take off both end walls.** Take out all 24 screws from outside and pull each wall straight off. If one sticks, tap it all round with a hammer.
-2. **Shave it round** with the edge of the shovel, from the ground. Never go thinner than 10 in over the peak or 7 in square to the roof: push a thin stick in until it meets the wood, then fill the hole.
+2. **Shave it round** with the edge of the shovel, from the ground, about 2 in all over and a bit more toward the ends. Finished, it is 15-1/2 in thick at the ground and 12-1/2 in over the peak, a little less at the ends. Never go thinner than 10 in over the peak or 7 in square to the roof: push a thin stick in until it meets the wood, then fill the hole.
 3. **Scratch in block lines** with a stick, no deeper than 1/2 in. Only for looks.
 
    ![Walls off and shaved](pics/08_walls_off_and_shaved.png)
