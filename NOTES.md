@@ -42,6 +42,14 @@ All calculated. Nothing has been built.
 ![Foot](figures/4_printed_foot.png)
 ![Peak](figures/5_printed_peak.png)
 
+## What the safety check changed
+- The plastic comes out too. If it will not, nobody sleeps in it.
+- The doors carry a warning and go on whenever nobody is with it. It is knocked down the last time you leave.
+- Limits for the cold, the alarm, cracks and sag are in the [safety list](BUILD.md#safety).
+- Still there: the snow misses its target with 300 lb on, and nothing would hold it up if it fell.
+
+This check can miss things. Someone qualified should look at the design before it is used.
+
 ## Air (`shelter.py`)
 One sleeper, 8 hours, no wind, in ppm of CO2. An estimate.
 
@@ -54,7 +62,7 @@ One sleeper, 8 hours, no wind, in ppm of CO2. An estimate.
 | Everything sealed | **87,000, deadly** | | |
 
 ## Guesses
-- That the wood drops and slides out. The plastic should let go, but nobody has tried it. The pull is not worked out: 120 lb of wood sliding on snow, plus whatever sticks.
+- That the wood drops and slides out, and that the plastic then peels off the snow. Nobody has tried either. The pull is not worked out: 120 lb of wood sliding on snow, plus whatever sticks.
 - Packed snow at 400 kg/m3, 13 L/h of CO2, hands-on hours, and the prices marked GUESS.
 
 ## Run

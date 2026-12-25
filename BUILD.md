@@ -4,12 +4,15 @@
 [Animated steps](https://claude.ai/artifact/Fb7PPUVtUnxUd2PjVt5m4N) | [Shopping list](parts_list.csv)
 
 ## Safety
-- **Nobody inside while the wood comes out or during the weight test, and nobody ever on top.**
-- Passing the weight test is good evidence, not proof. It adds about 12% to what the snow already carries.
-- Do not sleep in it in warm weather: only on nights below about 23 F. Test it again after a warm day.
-- Keep the air holes and the gap above each door clear. If snow is blowing or falling, sleep somewhere else.
-- Keep a CO2 alarm by your head, rated for the cold. If it sounds, push a door over and get out.
+- **Nobody inside while the wood comes out or during the weight test. Nobody ever on top.**
+- **A pass on the weight test does not show it is safe to sleep under.** 300 lb is only about 12% more than the snow already carries, about 1,600 lb sits over the room, and with the weight on the snow misses my 1.5 target.
+- Have someone qualified look at it first.
+- Sleep in it only on nights between about 14 and 23 F, and not if snow is blowing or falling. Test it again after a warm day.
+- Stop using it if any crack shows, or the peak has dropped about 2 in. Measure floor to peak at the opening once the wood is out. The 2 in is my judgment, not calculated.
+- Keep the air holes and the gap above each door clear. Never wedge, tie or bank snow against the doors.
+- Keep a battery CO2 alarm by your head. The listed one is rated to 14 F. Try it in the cold first. If it sounds, push a door over and get out.
 - Have someone check on you during the night. No stove or candle.
+- Lean both doors on whenever nobody is with it. They carry the warning.
 
 ## Before you start
 Get permission from whoever runs the field. You need 3 to 4 in of snow over about 35 x 35 ft, two nights below about 27 F, and ground with **no ice or standing water**.
@@ -35,7 +38,7 @@ In the laser files red is cut, blue is holes, black is engraved. They already al
 
    ![One frame](pics/2_one_frame.png)
 2. **Build three more on top of it**, so they all match.
-3. **Slot the two doors together.** Two lower panels side by side, one above the middle. Push the hooks of two ribs through the slots and slide them down until they lock. No screws.
+3. **Slot the two doors together.** Two lower panels side by side, one above the middle, words up. Push the hooks of two ribs through the slots and slide them down until they lock. No screws.
 
    ![Door](pics/8_door.png)
 
@@ -48,15 +51,15 @@ In the laser files red is cut, blue is holes, black is engraved. They already al
 
    ![Where the blocks go, shown without the roof](pics/3_frames_on_blocks.png)
 7. **Pile and pack the snow**, about 2,500 lb, in layers, both sides about level. Push the snow stick straight in on top and halfway up the sides. If it hits wood before its line, add snow. That is about 1 ft on top and 1-1/2 ft on the sides. Leave both ends open.
-8. **Round it off and scratch block lines** about 1/2 in deep, only for looks. Leave it two cold nights.
+8. **Round it off and scratch block lines** about 1/2 in deep, only for looks. Leave it two cold nights, with a door leaning on each end, words out. If a roof sheet sticks out, stand the door a few inches further out.
 
    ![Snow on](pics/5_snow_on.png)
-9. **Knock out the blocks** from outside with the pole and a hammer, safety glasses on. Middle two rows first, then the ends. The wood drops 1-1/2 in.
+9. **Knock out the blocks** from outside with the pole and a hammer. Safety glasses on, doors away, head and hands out of the opening. Middle two rows first, then the ends. The wood drops 1-1/2 in. If a block sticks, never reach or crawl in: hit it with the pole, or knock the snow down.
 
    ![Wood dropped, cut in half](pics/6_wood_dropped.png)
-10. **Drag the wood out.** Rake the blocks clear, tie the rope to both feet of one end frame, and pull it straight out, about 120 lb. The plastic can stay. If the snow falls, that is your answer.
+10. **Drag the wood out.** Rake the blocks clear, tie the rope to both feet of one end frame, and pull it straight out, about 120 lb. Then pull the plastic out too, from outside. If it will not peel off, nobody sleeps in it. If the snow falls, that is your answer.
 
     ![Wood coming out](pics/7_wood_out.png)
 11. **Put weight on it.** Lay a leftover OSB strip (about 15 x 48 in) along the top. From the side, set on about 300 lb of anything heavy, a bit at a time. Wait 10 minutes. If it cracks or drops, take it down. If it holds, take the weight off.
-12. **Lean a door on each end**, outside, ribs out, fastened to nothing. A push from inside knocks it over.
-13. **Afterward**, check that it is empty and push the snow in from outside with the pole. Take the plastic and the wood home.
+12. **Lean a door on each end**, outside, ribs and words out. A push from inside has to knock it over.
+13. **Knock it down the last time you leave.** Never leave it standing unwatched after that. Check that it is empty and push the snow in from outside with the pole. Take everything home.
