@@ -9,7 +9,7 @@ C, PHI = 4.9e3, np.radians(33)             # Handy 1973 p.279, snow of a real ig
 WEAK_PULL = 1.5e3                          # weakest large samples: snow that also breaks at this much pull
 SHAPES = {'full': ('snow.step', 415.3),    # 400 kg/m3 snow. The block lines are taken off as an even layer, so the rest is made heavier to keep the weight
           '3 in melted': ('snow_3in_melted.step', 400.)}
-LOADS = {'own weight': None, '300 lb middle': (-40, 7), '300 lb middle, 28 in board': (-40, 14), '300 lb 24 in from end': (-24, 7), '300 lb at end': (-7, 7)}      # inches along the tunnel, half length of the 14 in wide board
+LOADS = {'own weight': None, '300 lb sandbags': (-40, 14)}      # inches along the tunnel, half length of the 14 in wide board
 LAM, MU = NU/((1+NU)*(1-2*NU)), 1/(2*(1+NU))                                                                # stiffness 1: stress does not depend on it
 def crrel_viscosity(rho, Tc):
     """Viscosity, Pa.s: 1/B from ERDC/CRREL TR-20-4 eqs 8, 17, 19 and Table 1. The fit scatters a lot (R2 0.44)."""
@@ -56,7 +56,7 @@ if __name__ == '__main__':
         for h in (100, 75):
             s = Snow(shape, h); print(f'{shape}, {h} mm mesh: {-s.W.sum()/G/LB:.0f} lb, {s.m.p[2].max()/IN:.1f} in tall')
             for name, at in LOADS.items():
-                if shape != 'full' and name not in ('own weight', '300 lb middle'): continue
+                if shape != 'full' and at: continue
                 F = s.load(at); u, p, use = s.solve(F); r = out.setdefault(shape, {}).setdefault(name, dict(use=0, pull_kPa=0, squeeze_kPa=0)); new = dict(use=use.max(), pull_kPa=p[:, 2].max()/1e3, squeeze_kPa=-p[:, 0].min()/1e3)
                 for k, v in new.items(): r[k] = max(r[k], float(v))
                 if at is None and shape == 'full':

@@ -56,12 +56,16 @@ Get MIT's permission in writing, including for sleeping there.
 2. Screw on the roof halves: four 1-1/4 in screws per leg, at 4, 13, 31 and 40 in down from the peak. None in between, where a hole weakens the leg most. Sink the heads flush.
 
    ![Roof on](pics/05_roof_on.png)
-3. Drape **two loose layers of plastic** over the roof, each 84 x 100 in. The snow may freeze to them, and that is fine: the wood is meant to slide off.
+3. Drape **two sheets of plastic** over the roof, each 84 x 100 in.
+   - **Inner sheet:** tape it to the wood, three pieces on each slope at both ends. It can stay with the wood.
+   - **Outer sheet:** lay it on top, loose, and tape it to nothing. The snow may freeze to it, so it has to slide off the inner one. Your helper holds it until the end walls are on, and the first snow along both sides holds it after that.
+
    Trim both so they just touch the ground: **no plastic under the snow, or its feet could slide outward.**
-4. Tape plastic over the inner face of each end wall and cut it away at the doorway. Screw the walls on, six 1-1/4 in screws up each side. They come off again on day 3.
+4. Tape plastic over the inner face of each end wall and cut it away at the doorway. Stand one wall across each open end of the tent, with its cut-out over the doorway.
+   Drive twelve 1-1/4 in screws into each from outside: six up one side into the leg, and two into each packing block on the other. They come off again on day 3.
 
    ![End walls on](pics/06_end_walls_on.png)
-5. Pile snow in 4 in layers and beat each one down hard, both sides even. **Press the first layer in by hand next to the wood** instead of beating it.
+5. Start with a little snow along both sides, to hold the plastic down. Then pile it in 4 in layers and beat each one down hard, both sides even. **Press the first layer in by hand next to the wood** instead of beating it.
    Before it freezes, look in from both ends and rake out any snow under the roof edge or round the spacers with the pole. Snow there would stop the wood dropping.
 6. Make a rounded heap about 2 in fatter all over than the finished shape: **15-1/2 in thick at the ground and 12-1/2 in over the peak**, a little less at the ends.
    Finished, that is about 2,000 lb of snow. Share it and take breaks: it is hard on hearts and backs.
