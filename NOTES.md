@@ -5,15 +5,16 @@
 | | Before | Now |
 |---|---|---|
 | Parts to make | 131 | 45 |
-| Screws | 306 | 88 |
+| Screws | 306 | 88, plus 20 temporary |
 | Laser sheets | 27 | 7 |
 | Filament | 1.9 kg | 1.97 kg |
-| Hands-on hours, without machine time (guess) | about 20 | about 9 |
-| Cost, buying filament | $357 | $159 |
+| Hands-on hours, without machine time (guess) | about 20 | about 10 |
+| Cost, buying filament | $357 | $195 |
 
 - **Four frames, not six.** Four passed every strength check, for a third less work.
 - **Boards can be 1 in off either way.** The legs never touch at the peak, so their push goes through the print and screws. A first, flat peak joint failed at this. The legs now lie against a solid wedge, with three screws a side driven from inside the V.
-- Gone: end walls, depth stakes, string and sag ruler, cutting guide, bed bridges, small roof panels.
+- **End walls came back, but only for packing.** With open ends the snow had nothing to be packed against. Two whole OSB sheets, 16 screws, taken off again before the wood comes out.
+- Gone: permanent end walls, depth stakes, string and sag ruler, cutting guide, bed bridges, small roof panels.
 - Snow: 12.5 in thick on top, 18.5 in at the ground, about 2,500 lb.
 
 ## Force checks
@@ -34,6 +35,7 @@ All calculated. Nothing has been built.
 - **A poor print of the peak would break at once at 0.87 times the knock-out load.** Print it with the settings in the file, and wear safety glasses.
 - Knocking out blocks loads the frames still up, by at most 1.43 times. Doing the middle two rows first keeps it lowest.
 - By hand only: peak screws carry about 41 lb each, 58 at knock-out, of roughly 90 to 100 allowed. The OSB is at about two thirds of its allowed bending.
+- End walls, by hand: loose snow would push on each with about 230 to 330 lb. Eight 3 in screws should hold about 600 lb or more in pullout, at 1 in or so into the leg. Stamping hard beside a wall adds to the push and was not worked out. The sheet's low corners would bend a lot, about 11 MPa.
 - **Not modeled:** sagging, cracks, warm snow, uneven packing, wind, PETG in the cold, and the feet of the snow sliding on ice. The snow model takes the feet as frozen down.
 
 ![Own weight](figures/1_own_weight.png)
@@ -64,7 +66,7 @@ The CO2 alarm was dropped to save about $107. Nothing now warns the sleeper if t
 | Everything sealed | **87,000, deadly** | | |
 
 ## Guesses
-- That the wood drops and slides out, and that the plastic then peels off the snow. Nobody has tried either. The pull is not worked out: 120 lb of wood sliding on snow, plus whatever sticks.
+- That the wood drops and slides out, and that the plastic then peels off the snow. Nobody has tried either, or done it alone. The pull is not worked out: 120 lb of wood sliding on snow, plus whatever sticks.
 - Packed snow at 400 kg/m3, 13 L/h of CO2, hands-on hours, and the prices marked GUESS.
 
 ## Run

@@ -1,6 +1,6 @@
 # Build it
 
-**Designed and simulated only. Nothing has been built yet.** Get one helper. Sizes are rough: an inch off does no harm.
+**Designed and simulated only. Nothing has been built yet.** The steps are written for one person. Sizes are rough: an inch off does no harm.
 [Animated steps](https://claude.ai/artifact/Fb7PPUVtUnxUd2PjVt5m4N) | [Shopping list](parts_list.csv)
 
 ## Safety
@@ -26,6 +26,8 @@ Get permission from whoever runs the field. You need 3 to 4 in of snow over abou
 | Ties | 4 | 35 in (34 to 36 fits) | Saw from 2x4 |
 | Blocks | 8 | 9 in | Saw from 2x4 |
 | Roof sheets | 2 | 80 x 48 in | One cut across each OSB sheet. Keep the strips |
+| End walls | 2 | 96 x 48 in | Whole OSB sheets, no cuts. Only used while you pack the snow |
+| Plastic | 3 pieces | 8 x 8 ft | Scissors. One for the roof, one for each end wall |
 | Joints | 4 peaks, 8 feet | | Print `print/plate-1` to `plate-4`, PETG, settings are in the files |
 | Doors and snow stick | 11 pieces | | Laser `cut/sheet-1` to `sheet-7` in 5 mm plywood, 24 x 18 in blanks |
 
@@ -44,23 +46,33 @@ In the laser files red is cut, blue is holes, black is engraved. They already al
    ![Door](pics/8_door.png)
 
 ## On the field
-4. **Stand the frames** in a row on stamped snow, about 25 in apart. Stamp about 9 x 9 ft.
-5. **Screw on the two roof sheets**, tops meeting at the peak. Three screws into each leg, about 14, 28 and 42 in down.
+4. **Stand the frames** in a row on stamped snow, about 25 in apart. Stamp about 9 x 9 ft. Lay the pole flat along the ties with one 3 in screw down into each, so they stand by themselves. Take it off once the roof is on.
+5. **Screw on the two roof sheets**, tops meeting at the peak. Three screws into each leg, about 14, 28 and 42 in down. The outer frames should sit about 1 in inside the ends of the sheets, or the end wall screws will not reach.
 
    ![Roof on](pics/4_roof_on.png)
-6. **Slide a block flat under each foot** and drape about 8 x 8 ft of plastic over the roof, attached to nothing.
+6. **Slide a block flat under each foot.** Lever each foot up with the pole over an offcut and kick the block in. Then drape about 8 x 8 ft of plastic over the roof, attached to nothing.
 
    ![Where the blocks go, shown without the roof](pics/3_frames_on_blocks.png)
-7. **Pile and pack the snow**, about 2,500 lb, in layers, both sides about level. Push the snow stick straight in on top and halfway up the sides. If it hits wood before its line, add snow. That is about 1 ft on top and 1-1/2 ft on the sides. Leave both ends open.
-8. **Round it off and scratch block lines** about 1/2 in deep, only for looks. Leave it two cold nights, with a door leaning on each end, words out. If a roof sheet sticks out, stand the door a few inches further out.
+7. **Screw a whole OSB sheet across each end**, so the snow has something to pack against.
+   - Heap two mounds of snow about 9 in high at each end, a bit wider apart than the tent. Stand the sheet on them, long side down, centered by eye, with plastic folded over its top edge on the snow side.
+   - Drive 8 of the 3 in screws into the two legs. Measure up from the bottom edge of the sheet and out from the middle, both ways: up 4 in and out 16, up 9 and out 13, up 14 and out 10, up 24 and out 4. If a screw spins free it missed the leg, so move over an inch.
+
+   ![End walls on](pics/10_end_walls.png)
+8. **Pile and pack the snow**, about 2,500 lb, in layers, both sides about level. The snow stick has two lines:
+   - **TOP, 12-1/2 in:** push it straight down over the peak.
+   - **SIDES, 19-1/2 in:** push it in square to the snow, halfway up each side.
+
+   If it hits wood before the line, add snow. Check near the middle; within 1 ft of each end, an inch or two less is right. Pack right up to the end walls, but more gently. If one bows out or a screw pulls, stop and add screws.
+9. **Round it off and scratch block lines** about 1/2 in deep, only for looks. Leave it two cold nights with the end walls on and a door leaning on each, words out.
 
    ![Snow on](pics/5_snow_on.png)
-9. **Knock out the blocks** from outside with the pole and a hammer. Safety glasses on, doors away, head and hands out of the opening. Middle two rows first, then the ends. The wood drops 1-1/2 in. If a block sticks, never reach or crawl in: hit it with the pole, or knock the snow down.
+10. **Take the end walls off.** Doors away, screws out, top ones last. Stand to one side: a sheet weighs about 45 lb. Slide it off sideways, peel off the plastic and shovel the mounds flat. If the ends crumble, stop: leave the wood in and nobody goes inside. Shave the outer edges round.
+11. **Knock out the blocks** from outside with the pole and a hammer. Safety glasses on, head and hands out of the opening. Middle two rows first, then the ends. The wood drops 1-1/2 in. If a block sticks, never reach or crawl in: hit it with the pole, or knock the snow down.
 
    ![Wood dropped, cut in half](pics/6_wood_dropped.png)
-10. **Drag the wood out.** Rake the blocks clear, tie the rope to both feet of one end frame, and pull it straight out, about 120 lb. Then pull the plastic out too, from outside. If it will not peel off, nobody sleeps in it. If the snow falls, that is your answer.
+12. **Drag the wood out.** Rake the blocks clear, tie the rope to both feet of one end frame, and pull it straight out from well back, about 120 lb. If it sticks, pull one side, then the other. If it still will not come, get a helper or knock the snow down. Never go in to free it. Then pull the plastic out too, from outside. If it will not peel off, nobody sleeps in it. If the snow falls, that is your answer.
 
     ![Wood coming out](pics/7_wood_out.png)
-11. **Put weight on it.** Lay a leftover OSB strip (about 15 x 48 in) along the top. From the side, set on about 300 lb of anything heavy, a bit at a time. Wait 10 minutes. If it cracks or drops, take it down. If it holds, take the weight off.
-12. **Lean a door on each end**, outside, ribs and words out. A push from inside has to knock it over.
-13. **Knock it down the last time you leave.** Never leave it standing unwatched after that. Check that it is empty and push the snow in from outside with the pole. Take everything home.
+13. **Put weight on it.** Lay a leftover OSB strip (about 15 x 48 in) along the top. From the side, set on about 300 lb of anything heavy, a bit at a time. Wait 10 minutes. If it cracks or drops, take it down. If it holds, take the weight off.
+14. **Lean a door on each end**, outside, ribs and words out. A push from inside has to knock it over.
+15. **Knock it down the last time you leave.** Never leave it standing unwatched after that. Check that it is empty and push the snow in from outside with the pole. Take everything home.

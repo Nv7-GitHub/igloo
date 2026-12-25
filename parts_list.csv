@@ -1,12 +1,13 @@
 item,qty,unit_usd,line_usd,price_checked_2026-12-24
 "2 x 4 x 8 ft stud, model 058449 (one is the pole)",7,3.98,27.86,Home Depot live
-"7/16 in x 4 x 8 ft OSB, model 386081",2,12.58,25.16,Home Depot live
+"7/16 in x 4 x 8 ft OSB, model 386081 (2 for the roof, 2 left whole for the end walls)",4,12.58,50.32,Home Depot live
 "Plywood underlayment, about 5 mm x 4 x 8 ft, cut by the store into 24 x 18 in blanks (7 of 10 used)",1,20.98,20.98,NOT CONFIRMED: from a search result only
 "Wood screws #10 x 1-1/2 in, 100 or more (88 needed)",1,12.00,12.00,GUESS
+"Deck screws, 3 in, small box (20 needed, all come out again)",1,8.00,8.00,GUESS
 "Clear plastic sheeting 10 x 25 ft 3.5 mil, model RSHD3510-25C",1,15.98,15.98,Home Depot live
 "Rope, 25 ft",1,8.00,8.00,GUESS
 "PETG filament, 1 kg roll (about 1.97 kg used, so almost none to spare)",2,20.00,40.00,GUESS. Free if you have it
-Subtotal,,,149.98,
-Massachusetts sales tax 6.25%,,,9.37,
-TOTAL,,,159.35,$116.85 if you already have the filament
+Subtotal,,,183.14,
+Massachusetts sales tax 6.25%,,,11.45,
+TOTAL,,,194.59,$152.09 if you already have the filament
 "Borrow or already own: laser cutter, 3D printer, saw, drill/driver with a 6 in long screw bit, hammer, safety glasses, gloves, shovels, 300 lb of anything heavy, pad and 0 F sleeping bag",,,,not priced
