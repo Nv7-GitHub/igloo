@@ -1,16 +1,23 @@
 {
- "wood": {
-  "psf": 48.0,
-  "leg_psi": 527.2331154684094,
-  "panel_inlb_ft": 186.245
+ "all open": {
+  "1 C warmer inside": 941.585229549248,
+  "3 C warmer inside": 721.1373726855911,
+  "5 C warmer inside": 653.2600058663901
  },
- "co2": {
-  "all open": 699.7758821335296,
-  "one end shut": 979.5517642670594,
-  "both low gaps blocked": 1467.8563886848744,
-  "both low gaps blocked, one end shut": 2515.712777369749,
-  "both low gaps blocked, one end shut, almost no warmth": 4049.881008140559,
-  "sealed": 84290.96774193548
+ "one end shut": {
+  "1 C warmer inside": 1463.170459098496,
+  "3 C warmer inside": 1022.2747453711822,
+  "5 C warmer inside": 886.5200117327804
  },
- "warmer_F": 5.268064498719553
+ "gaps above both doors shut": {
+  "1 C warmer inside": 2000.6193284117653,
+  "3 C warmer inside": 1332.5709947448586,
+  "5 C warmer inside": 1126.8744529757546
+ },
+ "one end shut, low holes snowed in at the other": {
+  "1 C warmer inside": 4275.0659293654535,
+  "3 C warmer inside": 2645.7233524465996,
+  "5 C warmer inside": 2144.0378954581247
+ },
+ "sealed": 87086.66666666667
 }

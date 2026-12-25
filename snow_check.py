@@ -1,4 +1,4 @@
-"""Does the snow hold? Solves the snow shape from the 3D model (STEP files in shape/), with the wood lowered and holding nothing.
+"""Does the snow hold? Solves the snow shape from the 3D model (STEP files in shape/), with the wood out.
 Quadratic tetrahedra, linear elastic, feet frozen to the ground. Snow is judged by Mohr-Coulomb: weak when pulled, stronger when squeezed.
 Run: python3 snow_check.py        stress and sag, about a minute, saved to snow_check.json
      python3 snow_check.py stand  also raises all load step by step and takes out crumbled snow (over an hour)"""
@@ -9,7 +9,7 @@ C, PHI = 4.9e3, np.radians(33)             # Handy 1973 p.279, snow of a real ig
 WEAK_PULL = 1.5e3                          # weakest large samples: snow that also breaks at this much pull
 SHAPES = {'full': ('snow.step', 415.3),    # 400 kg/m3 snow. The block lines are taken off as an even layer, so the rest is made heavier to keep the weight
           '3 in melted': ('snow_3in_melted.step', 400.)}
-LOADS = {'own weight': None, '300 lb sandbags': (-40, 14)}      # inches along the tunnel, half length of the 14 in wide board
+LOADS = {'own weight': None, '300 lb weight test': (-40, 24)}   # inches along the tunnel, half length of the 16 in wide board
 LAM, MU = NU/((1+NU)*(1-2*NU)), 1/(2*(1+NU))                                                                # stiffness 1: stress does not depend on it
 def crrel_viscosity(rho, Tc):
     """Viscosity, Pa.s: 1/B from ERDC/CRREL TR-20-4 eqs 8, 17, 19 and Table 1. The fit scatters a lot (R2 0.44)."""
@@ -32,8 +32,8 @@ class Snow:
     def load(s, at):
         """Snow's own weight, plus 300 lb spread over the part of the board that touches the snow."""
         if at is None: return s.W
-        y0, L = np.multiply(at, IN); f = s.m.facets_satisfying(lambda x: (x[2] > s.m.p[2].max()-7*IN) & (abs(x[0]) < 7*IN) & (abs(x[1]-y0) < L), boundaries_only=True)
-        fb = FacetBasis(s.m, s.B.elem, facets=f, intorder=4); on = lambda q: abs(q.n[2])*(abs(q.x[1]-y0) < L); area = Functional(on).assemble(fb)
+        y0, L = np.multiply(at, IN); f = s.m.facets_satisfying(lambda x: (x[2] > s.m.p[2].max()-9*IN) & (abs(x[0]) < 8*IN) & (abs(x[1]-y0) < L), boundaries_only=True)
+        fb = FacetBasis(s.m, s.B.elem, facets=f, intorder=4); on = lambda q: abs(q.n[2])*(abs(q.x[1]-y0) < L)*(abs(q.x[0]) < 8*IN); area = Functional(on).assemble(fb)
         return s.W+LinearForm(lambda v, q: -300*LB*G/area*on(q)*v[2]).assemble(fb)
     def solve(s, F):
         """Displacement, principal stresses (pull is positive) and share of strength used in every element."""
