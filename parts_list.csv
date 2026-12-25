@@ -2,14 +2,14 @@ item,qty,unit_usd,line_usd,price_checked_2026-12-24
 "Plywood underlayment, about 5 mm (1/5 in) x 4 x 8 ft, cut by the store into 24 x 18 in blanks",3,20.98,62.94,NOT CONFIRMED: from a search result only. Test-cut one panel first
 "7/16 in x 4 x 8 ft OSB, model 386081",2,12.58,25.16,Home Depot live
 "2 x 4 x 8 ft stud, model 058449 (one is the pole)",12,3.98,47.76,Home Depot live
-"1 x 3 x 8 ft furring strip, model 164704",2,2.87,5.74,Home Depot live
+"1 x 3 x 8 ft furring strip, model 164704 (two string posts, one longer shovel handle)",3,2.87,8.61,Home Depot live
 "Clear plastic sheeting 10 x 25 ft 3.5 mil, model RSHD3510-25C",1,15.98,15.98,Home Depot live
 "Roll of strong tape",1,6.00,6.00,GUESS
-"1-1/4 in coarse drywall screws 1 lb, model 114CDWS1 (282 needed; count per box not checked)",2,5.97,11.94,Home Depot live
+"Wood screws #8 x 1-1/4 in, flat head, star drive, box of 242, model 117325 (306 needed)",2,12.63,25.26,Home Depot live
 "5 gal bucket, model 05GLHD2",1,3.98,3.98,Home Depot live
-"CO2 monitor with alarm, e.g. Inkbird PTH-10C",1,33.00,33.00,NOT LIVE: from a review site. Must pass the cold test in BUILD.md
-"PETG filament, 1 kg roll (about 1.8 kg used)",2,20.00,40.00,GUESS. Free if you have it
-Subtotal,,,252.50,
-Massachusetts sales tax 6.25%,,,15.78,
-TOTAL,,,268.28,Over the $200 goal. $225.78 if you already have the filament
-"Borrow or already own: laser cutter, 3D printer, handsaw, drill/driver, clamps, hammer, safety glasses, work gloves, long-handled shovel, luggage scale, rope, sign, 2 battery lights, 30 sandbags of 10 lb or less (300 lb; buying them adds more), pad and 0 F sleeping bag",,,,not priced
+"CO2 alarm rated for the cold: GasDog GD1000-BCM01, listed down to 14 F",1,100.49,100.49,gasdog.com live. Must still pass the cold test in BUILD.md
+"PETG filament, 1 kg roll (about 1.9 kg used)",2,20.00,40.00,GUESS. Free if you have it
+Subtotal,,,336.18,
+Massachusetts sales tax 6.25%,,,21.01,
+TOTAL,,,357.19,Over the $200 goal. $314.69 if you already have the filament
+"Borrow or already own: laser cutter, 3D printer, handsaw, drill/driver, clamps, hammer, safety glasses, work gloves, long-handled shovel, fire extinguisher, luggage scale, 55 ft of rope, sign, 4 battery lights, 60 sandbags of 5 lb (300 lb; buying them adds more), pad and 0 F sleeping bag",,,,not priced
