@@ -9,7 +9,7 @@
 | Days on the field before sleeping | 9 | 3 |
 | Peak pull, own weight | 3.5 kPa | 0.6 kPa |
 | Winters with a long enough cold spell | 22 of 47 | 34 of 47 |
-| Cost | $197 | $177 |
+| Cost | $197 | $181 |
 
 Also considered:
 - Room for two (64 in wide, 96 in long): works, but needs 3,000 lb of snow and 5 sheets of OSB.
@@ -81,10 +81,12 @@ A second review, of the rounded version, led to these:
 - Safety glasses were missing from the tools.
 - 300 lb of small bags on a 14 in board would have made a pile reaching 7 ft up. The board is now twice as long.
 
+After those reviews the plan changed: **the wood now comes out before the load test**, so nothing is left inside to stop falling snow. It was never shown to do that. The load test now tests the snow alone, which is also what the force figures assume. The doors rest on the snow, on a strip across the back. This change has not had its own review.
+
 This check can miss things. Someone qualified should look the design over before it is used.
 
 ## Guesses
-- **That the wood lets go.** Two layers of plastic, the outer one loose, should slide, but this has not been tried, at home or on the field. If it does not drop, nobody sleeps in it.
+- **That the wood lets go and slides out.** Two layers of plastic, the outer one loose, should slide, but this has not been tried, at home or on the field. On paper the lowered wood has about 3/4 in to spare along the roof, 1-1/2 in at the peak and at most 0.2 in at the bottom edges, less any wrinkles in the plastic. It slid out freely as one rigid piece in Try it, with smooth, straight snow. The pull, 35 to 55 lb, is a guess at friction of 0.3 to 0.5 on about 115 lb. If it does not drop or come out, nobody sleeps in it.
 - Stamped snow at 400 kg/m3 (the bucket check), its stiffness, sideways push on the form at half the weight, snow staying put on the steep lower sides, 13 L/h of CO2, hours of work.
 - Not simulated: wind, soft ground, uneven packing, the screws, snow falling onto the wood.
 - Prices came from a Washington state store page. The tape price is a guess, the CO2 monitor price is not live, and how cold it can get and still work is unknown.
