@@ -10,8 +10,9 @@
 - Sleep in it only on nights between about 14 and 23 F, and not if snow is blowing or falling. Test it again after a warm day.
 - Stop using it if any crack shows, or the peak has dropped about 2 in. Measure floor to peak at the opening once the wood is out. The 2 in is my judgment, not calculated.
 - Keep the air holes and the gap above each door clear. Never wedge, tie or bank snow against the doors.
-- Keep a battery CO2 alarm by your head. The listed one is rated to 14 F. Try it in the cold first. If it sounds, push a door over and get out.
-- Have someone check on you during the night. No stove or candle.
+- There is no CO2 alarm, so the air holes are all you have. Clear the holes and the gaps above both doors before bed and keep your gear off them. Set a wake-up alarm for about every 2 hours and check them again. The 2 hours is my judgment.
+- If snow or wind starts, or you wake with a headache, dizzy or short of breath, push a door over and get out.
+- Have someone outside check on you and the holes during the night. No stove, candle or heater.
 - Lean both doors on whenever nobody is with it. They carry the warning.
 
 ## Before you start

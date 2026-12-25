@@ -8,5 +8,5 @@ A snow shelter for one. Screw four 2x4 triangles together with printed joints, s
 
 - **[3D model](https://claude.ai/artifact/Fb7PPUVtUnxUd2PjVt5m4N)**: animated steps, and you can pull the wood out yourself
 - **[Build it](BUILD.md)**
-- [Laser files](cut/), [print files](print/), [shopping list](parts_list.csv) (about $224 with tax, or $266 if you have to buy the filament)
+- [Laser files](cut/), [print files](print/), [shopping list](parts_list.csv) (about $117 with tax, or $159 if you have to buy the filament)
 - [Design notes](NOTES.md) and [sources](SOURCES.md)

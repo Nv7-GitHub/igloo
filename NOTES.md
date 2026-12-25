@@ -9,7 +9,7 @@
 | Laser sheets | 27 | 7 |
 | Filament | 1.9 kg | 1.97 kg |
 | Hands-on hours, without machine time (guess) | about 20 | about 9 |
-| Cost, buying filament | $357 | $266 |
+| Cost, buying filament | $357 | $159 |
 
 - **Four frames, not six.** Four passed every strength check, for a third less work.
 - **Boards can be 1 in off either way.** The legs never touch at the peak, so their push goes through the print and screws. A first, flat peak joint failed at this. The legs now lie against a solid wedge, with three screws a side driven from inside the V.
@@ -45,13 +45,15 @@ All calculated. Nothing has been built.
 ## What the safety check changed
 - The plastic comes out too. If it will not, nobody sleeps in it.
 - The doors carry a warning and go on whenever nobody is with it. It is knocked down the last time you leave.
-- Limits for the cold, the alarm, cracks and sag are in the [safety list](BUILD.md#safety).
+- Limits for the cold, blocked air holes, cracks and sag are in the [safety list](BUILD.md#safety).
 - Still there: the snow misses its target with 300 lb on, and nothing would hold it up if it fell.
 
 This check can miss things. Someone qualified should look at the design before it is used.
 
 ## Air (`shelter.py`)
 One sleeper, 8 hours, no wind, in ppm of CO2. An estimate.
+
+The CO2 alarm was dropped to save about $107. Nothing now warns the sleeper if the holes block, so the [safety list](BUILD.md#safety) asks for checks through the night instead.
 
 | | 1 C warmer inside | 3 C | 5 C |
 |---|---|---|---|

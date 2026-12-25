@@ -36,7 +36,6 @@ The Handy PDF does not show its year or volume, so "1973, vol. 26" is unconfirme
 | Empty igloo vs outside | about 5 C warmer | Measured, Kershaw |
 | Sleeper's CO2 | 13 L/h | Guess (textbook figure, not in `papers/`) |
 | CO2 build-up, both ends sealed | about 10,000 ppm an hour | Worked out: 13 L/h into about 1.2 m3 of air |
-| CO2 alarm, GasDog GD1000-BCM01 | 400-5,000 ppm, 14 to 122 F | Maker's page, gasdog.com/portable-co2-alarm. Not tested |
 | Melt per degree-day | 2.74 mm/C/day typical, 1.6-6.0 range | USDA National Engineering Handbook 630 ch. 11. We plan with 4 |
 
 ## Weather
